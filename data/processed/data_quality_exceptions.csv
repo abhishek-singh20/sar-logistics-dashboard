@@ -1,0 +1,761 @@
+job_no,booking_date,branch,zone,salesperson,customer,mode,direction,origin,destination,revenue,cost,currency,invoice_date,payment_date,status,gross_profit,gp_percent,invoice_before_booking,payment_before_invoice,negative_margin,delivered_without_invoice,unpaid_60_plus_days,days_outstanding
+JOB-0001,2026-11-10,Pune,West,Salesperson 001,Customer 001,Sea,Import,GBFXT,INNSA,538450.0,476850.0,INR,2026-10-15,,In transit,61600.0,11.440245148110318,True,False,False,False,True,68.0
+JOB-0002,2026-08-09,Chennai,South,Salesperson 002,Customer 002,Air,Import,JFK,BOM,163270.0,127790.0,INR,2026-09-13,,Delivered,35480.0,21.730875237336928,False,False,False,False,True,100.0
+JOB-0003,2026-11-30,Guwahati,East,Salesperson 003,Customer 003,Air,Export,CCU,PVG,29350.0,27840.0,INR,2026-10-12,,Delivered,1510.0,5.144804088586031,True,False,False,False,True,71.0
+JOB-0004,2026-11-22,Mumbai,West,Salesperson 004,Customer 004,Sea,Export,INMUN,GBFXT,85930.0,73920.0,INR,2026-05-12,,In transit,12010.0,13.976492493890374,True,False,False,False,True,224.0
+JOB-0005,2026-09-18,Kolkata,East,Salesperson 005,Customer 005,Sea,Import,CNSHA,INMUN,540240.0,440570.0,INR,2026-08-10,,Delivered,99670.0,18.44920775951429,True,False,False,False,True,134.0
+JOB-0006,2026-04-10,Jaipur,North,Salesperson 006,Customer 006,Sea,Export,INNSA,DEHAM,253800.0,235980.0,INR,2026-09-10,,Delivered,17820.0,7.021276595744681,False,False,False,False,True,103.0
+JOB-0007,2026-04-09,Ahmedabad,West,Salesperson 007,Customer 007,Sea,Import,NLRTM,INCOK,230500.0,189410.0,INR,2026-10-09,,In transit,41090.0,17.82646420824295,False,False,False,False,True,74.0
+JOB-0008,2026-10-11,Bhubaneswar,East,Salesperson 008,Customer 008,Air,Export,DEL,PVG,163460.0,129660.0,INR,2026-11-19,2026-10-12,Delivered,33800.0,20.67784167380399,False,True,False,False,False,
+JOB-0009,2026-11-20,Ahmedabad,West,Salesperson 007,Customer 009,Sea,Import,CNSHA,INCCU,456780.0,365010.0,INR,2026-09-12,,Delivered,91770.0,20.090634441087612,True,False,False,False,True,101.0
+JOB-0010,2026-11-22,Bengaluru,South,Salesperson 009,Customer 010,Air,Import,DXB,BLR,134420.0,116170.0,INR,2026-06-12,,Delivered,18250.0,13.576848683231663,True,False,False,False,True,193.0
+JOB-0011,2026-09-21,Bengaluru,South,Salesperson 010,Customer 011,Sea,Import,USNYC,INVTZ,17631.86,15841.15,AED,2026-06-10,2026-11-26,Delivered,1790.710000000001,10.156103780315865,True,False,False,False,False,
+JOB-0012,2026-07-09,Bengaluru,South,Salesperson 010,Customer 012,Sea,Import,GBFXT,INMAA,226960.0,172840.0,INR,2026-09-23,,In transit,54120.0,23.845611561508637,False,False,False,False,True,90.0
+JOB-0013,2026-02-09,Bengaluru,South,Salesperson 009,Customer 013,Sea,Export,INMAA,NLRTM,329900.0,289690.0,INR,2026-12-09,2026-07-12,Delivered,40210.0,12.188541982418915,False,True,False,False,False,
+JOB-0014,2026-10-20,Mumbai,West,Salesperson 011,Customer 014,Air,Import,LHR,BOM,102290.0,92880.0,INR,2026-03-11,,Delivered,9410.0,9.199335223384494,True,False,False,False,True,286.0
+JOB-0015,2026-09-16,Ahmedabad,West,Salesperson 012,Customer 015,Sea,Import,DEHAM,INVTZ,228610.0,208760.0,INR,2026-09-22,,Delivered,19850.0,8.682909758978171,False,False,False,False,True,91.0
+JOB-0016,2026-11-13,Jaipur,North,Salesperson 013,Customer 016,Air,Export,MAA,DXB,121970.0,144520.0,INR,2026-01-12,,In transit,-22550.0,-18.488152824465033,True,False,True,False,True,344.0
+JOB-0017,2026-10-29,Ahmedabad,West,Salesperson 007,Customer 017,Air,Export,DEL,LHR,185010.0,139580.0,INR,2026-05-11,2026-12-15,Delivered,45430.0,24.55542943624669,True,False,False,False,False,
+JOB-0018,2026-10-21,Bengaluru,South,Salesperson 010,Customer 018,Sea,Import,NLRTM,INVTZ,122850.0,112940.0,INR,2026-04-11,,Delivered,9910.0,8.066748066748067,True,False,False,False,True,255.0
+JOB-0019,2026-11-09,Chennai,South,Salesperson 014,Customer 003,Air,Import,NRT,MAA,53210.0,40450.0,INR,2026-09-17,2026-01-12,Delivered,12760.0,23.980454801729,True,True,False,False,False,
+JOB-0020,2026-09-22,Jaipur,North,Salesperson 006,Customer 019,Sea,Export,INCCU,USNYC,79900.0,69420.0,INR,2026-09-10,2026-10-27,Delivered,10480.0,13.11639549436796,True,False,False,False,False,
+JOB-0021,2026-09-28,Delhi,North,Salesperson 015,Customer 020,Air,Export,MAA,PVG,282090.0,265740.0,INR,2026-10-16,,Delivered,16350.0,5.7960225459959585,False,False,False,False,True,67.0
+JOB-0022,2026-11-17,Pune,West,Salesperson 001,Customer 001,Air,Export,CCU,PVG,92810.0,81290.0,INR,2026-02-12,,Delivered,11520.0,12.412455554358367,True,False,False,False,True,313.0
+JOB-0023,2026-11-29,Mumbai,West,Salesperson 004,Customer 021,Air,Export,DEL,JFK,138650.0,121410.0,INR,2026-11-12,,Delivered,17240.0,12.434186801298234,True,False,False,False,False,40.0
+JOB-0024,2026-04-10,Chennai,South,Salesperson 014,Customer 022,Sea,Export,INCOK,GBFXT,550930.0,438730.0,INR,2026-10-17,2026-06-11,In transit,112200.0,20.365563683226544,False,True,False,False,False,
+JOB-0025,2026-10-04,Kochi,South,Salesperson 016,Customer 023,Sea,Export,INCCU,SGSIN,186240.0,159290.0,INR,2026-08-10,2026-11-18,In transit,26950.0,14.470575601374572,True,False,False,False,False,
+JOB-0026,2026-12-11,Pune,West,Salesperson 001,Customer 024,Sea,Import,SGSIN,INCOK,177880.0,153840.0,INR,2026-11-28,,Delivered,24040.0,13.514729030807285,True,False,False,False,False,24.0
+JOB-0027,2026-09-20,Chennai,South,Salesperson 002,Customer 004,Sea,Import,AEJEA,INMAA,422130.0,319360.0,INR,2026-09-30,,Delivered,102770.0,24.345580745268045,False,False,False,False,True,83.0
+JOB-0028,2026-08-09,Kolkata,East,Salesperson 005,Customer 010,Sea,Export,INMUN,CNSHA,571260.0,470480.0,INR,2026-03-09,,Delivered,100780.0,17.641704302769316,True,False,False,False,True,288.0
+JOB-0029,2026-11-21,Ludhiana,North,Salesperson 017,Customer 025,Sea,Import,USNYC,INNSA,261810.0,241570.0,INR,2026-09-12,,Delivered,20240.0,7.730797142966274,True,False,False,False,True,101.0
+JOB-0030,2026-09-23,Ludhiana,North,Salesperson 018,Customer 018,Air,Export,BOM,PVG,78610.0,66690.0,INR,2026-08-10,,Delivered,11920.0,15.163465207988805,True,False,False,False,True,134.0
+JOB-0031,2026-03-09,Pune,West,Salesperson 001,Customer 026,Sea,Import,SGSIN,INMUN,429780.0,335020.0,INR,2026-09-21,2026-05-11,Delivered,94760.0,22.048489925077945,False,True,False,False,False,
+JOB-0032,2026-10-22,Bengaluru,South,Salesperson 010,Customer 025,Air,Export,MAA,NRT,133560.0,101500.0,INR,2026-02-11,2026-06-12,Delivered,32060.0,24.0041928721174,True,False,False,False,False,
+JOB-0033,2026-09-23,Ahmedabad,West,Salesperson 012,Customer 010,Air,Import,HKG,BLR,189120.0,171510.0,INR,2026-04-10,2026-10-21,Delivered,17610.0,9.311548223350254,True,False,False,False,False,
+JOB-0034,2026-12-09,Pune,West,Salesperson 001,Customer 025,Sea,Import,NLRTM,INNSA,215440.0,200230.0,INR,2026-09-19,,Delivered,15210.0,7.059970293353138,True,False,False,False,True,94.0
+JOB-0035,2026-08-10,Ludhiana,North,Salesperson 018,Customer 027,Sea,Export,INMUN,CNSHA,555480.0,527550.0,INR,2026-10-19,,Delivered,27930.0,5.028083819399439,False,False,False,False,True,64.0
+JOB-0036,2026-08-09,Pune,West,Salesperson 019,Customer 019,Air,Export,CCU,LHR,128470.0,100190.0,INR,2026-09-25,2026-06-11,Delivered,28280.0,22.01292130458473,False,True,False,False,False,
+JOB-0037,2026-11-10,Jaipur,North,Salesperson 013,Customer 016,Sea,Export,INVTZ,NLRTM,291840.0,242030.0,INR,2026-10-27,,Delivered,49810.0,17.067571271929825,True,False,False,False,False,56.0
+JOB-0038,2026-12-10,Kochi,South,Salesperson 020,Customer 025,Air,Export,BLR,NRT,180860.0,166840.0,INR,2026-10-17,,In transit,14020.0,7.751852261417672,True,False,False,False,True,66.0
+JOB-0039,2026-09-26,Kolkata,East,Salesperson 021,Customer 001,Air,Import,JFK,AMD,118610.0,88590.0,INR,2026-09-10,2026-11-27,Delivered,30020.0,25.309838968046538,True,False,False,False,False,
+JOB-0040,2026-11-30,Bengaluru,South,Salesperson 010,Customer 015,Sea,Import,VNSGN,INMAA,310480.0,265930.0,INR,2026-05-12,,In transit,44550.0,14.348750322081937,True,False,False,False,True,224.0
+JOB-0041,2026-10-25,Bhubaneswar,East,Salesperson 008,Customer 015,Sea,Export,INCOK,AEJEA,154290.0,119490.0,INR,2026-06-11,,Delivered,34800.0,22.554929029749175,True,False,False,False,True,194.0
+JOB-0042,2026-09-17,Bhubaneswar,East,Salesperson 008,Customer 028,Sea,Import,NLRTM,INMAA,256630.0,235120.0,INR,2026-07-10,,Delivered,21510.0,8.381716868643572,True,False,False,False,True,165.0
+JOB-0043,2026-10-30,Kolkata,East,Salesperson 021,Customer 029,Air,Export,DEL,HKG,227510.0,212540.0,INR,2026-02-11,,Delivered,14970.0,6.579930552503186,True,False,False,False,True,314.0
+JOB-0044,2026-09-30,Pune,West,Salesperson 019,Customer 016,Sea,Import,CNSHA,INCOK,6098.92,5202.05,USD,2026-10-15,2026-09-12,In transit,896.8699999999999,14.7053904625737,False,True,False,False,False,
+JOB-0045,2026-09-26,Bengaluru,South,Salesperson 010,Customer 030,Air,Export,MAA,DXB,195910.0,148620.0,INR,2026-05-10,2026-10-28,Delivered,47290.0,24.138635087540198,True,False,False,False,False,
+JOB-0046,2026-09-30,Bhubaneswar,East,Salesperson 022,Customer 010,Air,Export,BOM,LHR,178140.0,148640.0,INR,2026-10-18,,In transit,29500.0,16.560008981699788,False,False,False,False,True,65.0
+JOB-0047,2026-09-27,Bhubaneswar,East,Salesperson 008,Customer 030,Sea,Import,DEHAM,INVTZ,462010.0,345020.0,INR,2026-03-10,,In transit,116990.0,25.321962728079477,True,False,False,False,True,287.0
+JOB-0048,2026-10-27,Delhi,North,Salesperson 023,Customer 021,Sea,Export,INCOK,VNSGN,418350.0,354490.0,INR,2026-04-11,,In transit,63860.0,15.264730488825146,True,False,False,False,True,255.0
+JOB-0049,2026-05-10,Jaipur,North,Salesperson 013,Customer 031,Air,Import,NRT,AMD,270650.0,201430.0,INR,2026-10-17,,In transit,69220.0,25.5754664696102,False,False,False,False,True,66.0
+JOB-0050,2026-09-30,Kochi,South,Salesperson 016,Customer 013,Sea,Import,GBFXT,INVTZ,565520.0,475740.0,INR,2026-10-14,,In transit,89780.0,15.875654265101147,False,False,False,False,True,69.0
+JOB-0051,2026-11-10,Delhi,North,Salesperson 023,Customer 032,Air,Import,FRA,CCU,274580.0,255900.0,INR,2026-10-26,,Delivered,18680.0,6.803117488527934,True,False,False,False,False,57.0
+JOB-0052,2026-09-19,Bhubaneswar,East,Salesperson 008,Customer 007,Air,Export,BOM,LHR,18680.0,15860.0,INR,2026-07-10,2026-11-11,Delivered,2820.0,15.096359743040685,True,False,False,False,False,
+JOB-0053,2026-11-26,Ahmedabad,West,Salesperson 012,Customer 032,Sea,Export,INCCU,NLRTM,472310.0,421010.0,INR,2026-07-12,,Delivered,51300.0,10.861510448646017,True,False,False,False,True,163.0
+JOB-0054,2026-09-23,Ludhiana,North,Salesperson 018,Customer 015,Sea,Import,GBFXT,INCOK,112340.0,128030.0,INR,2026-10-13,,Delivered,-15690.0,-13.966530176250668,False,False,True,False,True,70.0
+JOB-0055,2026-12-10,Kolkata,East,Salesperson 005,Customer 033,Sea,Export,INMUN,SGSIN,597070.0,464640.0,INR,2026-10-25,,Delivered,132430.0,22.179978896946757,True,False,False,False,False,58.0
+JOB-0056,2026-11-14,Guwahati,East,Salesperson 003,Customer 034,Sea,Export,INVTZ,NLRTM,173980.0,146340.0,INR,2026-04-12,,Delivered,27640.0,15.886883549833314,True,False,False,False,True,254.0
+JOB-0057,2026-07-10,Chennai,South,Salesperson 002,Customer 035,Sea,Import,USNYC,INCCU,446960.0,348520.0,INR,2026-10-14,2026-01-12,Delivered,98440.0,22.02434222301772,False,True,False,False,False,
+JOB-0058,2026-09-15,Ahmedabad,West,Salesperson 007,Customer 036,Air,Import,SIN,BOM,60290.0,54630.0,INR,2026-05-10,2026-11-21,Delivered,5660.0,9.387958202023553,True,False,False,False,False,
+JOB-0059,2026-11-23,Kochi,South,Salesperson 016,Customer 020,Air,Export,MAA,HKG,153390.0,133120.0,INR,2026-04-12,,Delivered,20270.0,13.21468153073864,True,False,False,False,True,254.0
+JOB-0060,2026-09-21,Delhi,North,Salesperson 023,Customer 008,Air,Export,MAA,HKG,134480.0,104450.0,INR,2026-09-28,2026-05-11,Delivered,30030.0,22.33045806067817,False,True,False,False,False,
+JOB-0061,2026-09-10,Ahmedabad,West,Salesperson 007,Customer 037,Sea,Export,INMAA,NLRTM,102460.0,90210.0,INR,2026-10-16,,Delivered,12250.0,11.955885223501854,False,False,False,False,True,67.0
+JOB-0062,2026-06-10,Chennai,South,Salesperson 014,Customer 011,Sea,Import,VNSGN,INCOK,284970.0,225970.0,INR,2026-10-14,2026-05-11,Delivered,59000.0,20.70393374741201,False,True,False,False,False,
+JOB-0063,2026-11-11,Bengaluru,South,Salesperson 010,Customer 038,Sea,Export,INVTZ,NLRTM,391530.0,329510.0,INR,2026-11-15,2026-11-12,Delivered,62020.0,15.840420912829156,False,True,False,False,False,
+JOB-0064,2026-11-25,Delhi,North,Salesperson 023,Customer 003,Air,Import,FRA,MAA,276140.0,244820.0,INR,2026-04-12,,In transit,31320.0,11.342072861591946,True,False,False,False,True,254.0
+JOB-0065,2026-11-09,Jaipur,North,Salesperson 013,Customer 034,Sea,Export,INCOK,USNYC,14880.09,13819.03,AED,2026-09-29,2026-11-15,Delivered,1061.0599999999995,7.130736440438193,True,False,False,False,False,
+JOB-0066,2026-08-09,Ahmedabad,West,Salesperson 012,Customer 036,Sea,Export,INVTZ,DEHAM,392410.0,338030.0,INR,2026-09-20,,Delivered,54380.0,13.857954690247446,False,False,False,False,True,93.0
+JOB-0067,2026-10-23,Ahmedabad,West,Salesperson 012,Customer 039,Sea,Import,NLRTM,INMAA,252090.0,214010.0,INR,2026-01-11,,Delivered,38080.0,15.105716212463802,True,False,False,False,True,345.0
+JOB-0068,2026-09-17,Chennai,South,Salesperson 014,Customer 028,Air,Import,SIN,CCU,237980.0,191010.0,INR,2026-09-27,,Delivered,46970.0,19.736952685099588,False,False,False,False,True,86.0
+JOB-0069,2026-12-09,Delhi,North,Salesperson 023,Customer 038,Sea,Export,INNSA,SGSIN,230530.0,199260.0,INR,2026-09-18,2026-10-19,Delivered,31270.0,13.564395089576195,True,False,False,False,False,
+JOB-0070,2026-09-18,Jaipur,North,Salesperson 006,Customer 037,Sea,Import,NLRTM,INMAA,300780.0,275110.0,INR,2026-01-10,2026-10-23,Delivered,25670.0,8.534477026398033,True,False,False,False,False,
+JOB-0071,2026-11-20,Pune,West,Salesperson 019,Customer 040,Sea,Export,INNSA,NLRTM,73630.0,59980.0,INR,2026-10-12,,Delivered,13650.0,18.53863914165422,True,False,False,False,True,71.0
+JOB-0072,2026-10-10,Guwahati,East,Salesperson 024,Customer 002,Sea,Export,INMUN,SGSIN,578030.0,458310.0,INR,2026-10-14,,Delivered,119720.0,20.711727764994897,False,False,False,False,True,69.0
+JOB-0073,2026-03-10,Mumbai,West,Salesperson 011,Customer 041,Sea,Import,DEHAM,INMUN,493440.0,443660.0,INR,2026-10-23,,Delivered,49780.0,10.088359273670559,False,False,False,False,True,60.0
+JOB-0074,2026-01-10,Delhi,North,Salesperson 023,Customer 004,Sea,Export,INMUN,VNSGN,486180.0,459090.0,INR,2026-07-10,,Delivered,27090.0,5.572010366530915,False,False,False,False,True,165.0
+JOB-0075,2026-10-10,Bhubaneswar,East,Salesperson 008,Customer 013,Air,Export,DEL,SIN,174290.0,152530.0,INR,2026-10-17,,Delivered,21760.0,12.484938894945206,False,False,False,False,True,66.0
+JOB-0076,2026-10-31,Chennai,South,Salesperson 002,Customer 042,Sea,Export,INNSA,NLRTM,434930.0,395960.0,INR,2026-07-11,2026-11-26,Delivered,38970.0,8.960062538799347,True,False,False,False,False,
+JOB-0077,2026-09-24,Jaipur,North,Salesperson 013,Customer 022,Sea,Export,INMUN,NLRTM,476210.0,401160.0,INR,2026-02-10,2026-10-24,Delivered,75050.0,15.759853845992314,True,False,False,False,False,
+JOB-0078,2026-12-09,Pune,West,Salesperson 019,Customer 004,Sea,Export,INNSA,NLRTM,237810.0,195350.0,INR,2026-05-09,2026-10-19,Delivered,42460.0,17.854589798578697,True,False,False,False,False,
+JOB-0079,2026-10-18,Mumbai,West,Salesperson 025,Customer 043,Sea,Export,INCCU,VNSGN,119380.0,109190.0,INR,2026-10-21,,Delivered,10190.0,8.535768135366057,False,False,False,False,True,62.0
+JOB-0080,2026-01-11,Bhubaneswar,East,Salesperson 008,Customer 044,Sea,Export,INVTZ,DEHAM,177130.0,161110.0,INR,2026-11-18,2026-10-12,Delivered,16020.0,9.044204821317676,False,True,False,False,False,
+JOB-0081,2026-10-30,Ahmedabad,West,Salesperson 007,Customer 029,Air,Import,JFK,MAA,49920.0,41650.0,INR,2026-03-11,,Delivered,8270.0,16.56650641025641,True,False,False,False,True,286.0
+JOB-0082,2026-11-09,Kochi,South,Salesperson 016,Customer 045,Sea,Export,INCCU,CNSHA,399940.0,307350.0,INR,2026-09-15,2026-10-11,Delivered,92590.0,23.150972645896882,True,False,False,False,False,
+JOB-0083,2026-09-14,Ahmedabad,West,Salesperson 012,Customer 037,Sea,Import,VNSGN,INCOK,102390.0,76590.0,INR,2026-09-19,,Delivered,25800.0,25.19777322004102,False,False,False,False,True,94.0
+JOB-0084,2026-09-28,Mumbai,West,Salesperson 004,Customer 043,Air,Export,BOM,DXB,33570.0,29620.0,INR,2026-10-16,,Delivered,3950.0,11.766458147155198,False,False,False,False,True,67.0
+JOB-0085,2026-11-26,Pune,West,Salesperson 001,Customer 029,Sea,Export,INVTZ,USNYC,432660.0,392870.0,INR,2026-10-12,,Delivered,39790.0,9.196597790412795,True,False,False,False,True,71.0
+JOB-0086,2026-10-18,Mumbai,West,Salesperson 011,Customer 046,Air,Export,MAA,SIN,417.23,320.6,USD,2026-02-11,,Delivered,96.63,23.159887831651606,True,False,False,False,True,314.0
+JOB-0087,2026-11-13,Pune,West,Salesperson 019,Customer 029,Sea,Import,USNYC,INCCU,110550.0,93620.0,INR,2026-01-12,,Delivered,16930.0,15.314337403889644,True,False,False,False,True,344.0
+JOB-0088,2026-09-19,Mumbai,West,Salesperson 004,Customer 022,Sea,Import,NLRTM,INVTZ,117060.0,93680.0,INR,2026-09-26,,In transit,23380.0,19.972663591320693,False,False,False,False,True,87.0
+JOB-0089,2026-12-10,Jaipur,North,Salesperson 006,Customer 015,Sea,Import,AEJEA,INNSA,374250.0,337750.0,INR,,,Delivered,36500.0,9.752839011356047,False,False,False,True,False,
+JOB-0090,2026-12-09,Chennai,South,Salesperson 002,Customer 023,Air,Export,BLR,FRA,36040.0,33520.0,INR,2026-09-26,2026-10-22,Delivered,2520.0,6.992230854605993,True,False,False,False,False,
+JOB-0091,2026-09-28,Kolkata,East,Salesperson 021,Customer 047,Sea,Import,DEHAM,INNSA,507580.0,434110.0,INR,2026-10-17,2026-07-12,In transit,73470.0,14.474565585720478,False,True,False,False,False,
+JOB-0092,2026-09-25,Mumbai,West,Salesperson 004,Customer 048,Air,Import,PVG,BOM,240020.0,222830.0,INR,2026-10-13,,In transit,17190.0,7.161903174735438,False,False,False,False,True,70.0
+JOB-0093,2026-11-09,Jaipur,North,Salesperson 013,Customer 042,Air,Import,FRA,MAA,86420.0,75480.0,INR,2026-09-18,2026-10-12,Delivered,10940.0,12.659106688266606,True,False,False,False,False,
+JOB-0094,2026-10-19,Pune,West,Salesperson 001,Customer 049,Air,Export,BOM,LHR,193560.0,177480.0,INR,2026-03-11,2026-02-12,Delivered,16080.0,8.307501549907006,True,True,False,False,False,
+JOB-0095,2026-09-17,Bengaluru,South,Salesperson 009,Customer 022,Sea,Import,DEHAM,INMAA,384850.0,307030.0,INR,2026-09-23,,Delivered,77820.0,20.220865272183968,False,False,False,False,True,90.0
+JOB-0096,2026-05-09,Guwahati,East,Salesperson 003,Customer 050,Air,Import,SIN,MAA,2846.51,2212.41,USD,2026-09-24,,Delivered,634.1000000000004,22.276401628661073,False,False,False,False,True,89.0
+JOB-0097,2026-05-10,Delhi,North,Salesperson 023,Customer 003,Sea,Export,INCOK,SGSIN,123620.0,98580.0,INR,2026-10-25,2026-05-12,Delivered,25040.0,20.255622067626597,False,True,False,False,False,
+JOB-0098,2026-11-11,Delhi,North,Salesperson 015,Customer 051,Sea,Import,AEJEA,INCCU,459550.0,546440.0,INR,2026-11-25,,Delivered,-86890.0,-18.90762702643891,False,False,True,False,False,27.0
+JOB-0099,2026-06-10,Mumbai,West,Salesperson 011,Customer 037,Sea,Import,SGSIN,INVTZ,437540.0,389830.0,INR,2026-10-17,2026-05-12,Delivered,47710.0,10.904145906659963,False,True,False,False,False,
+JOB-0100,2026-10-10,Kolkata,East,Salesperson 021,Customer 008,Sea,Export,INMUN,CNSHA,193310.0,157290.0,INR,2026-10-15,,Delivered,36020.0,18.633283327298123,False,False,False,False,True,68.0
+JOB-0101,2026-10-26,Pune,West,Salesperson 001,Customer 029,Sea,Import,DEHAM,INMUN,6994.69,5917.7,AED,2026-08-11,,In transit,1076.9899999999998,15.397251343519153,True,False,False,False,True,133.0
+JOB-0102,2026-06-10,Bhubaneswar,East,Salesperson 022,Customer 051,Sea,Export,INMUN,VNSGN,511280.0,396660.0,INR,2026-12-10,2026-11-11,Delivered,114620.0,22.418244406196212,False,True,False,False,False,
+JOB-0103,2026-12-10,Guwahati,East,Salesperson 024,Customer 052,Air,Import,FRA,CCU,121130.0,91060.0,INR,2026-10-16,,Delivered,30070.0,24.824568645257163,True,False,False,False,True,67.0
+JOB-0104,2026-11-25,Delhi,North,Salesperson 023,Customer 030,Air,Export,CCU,PVG,268660.0,240330.0,INR,2026-03-12,,Delivered,28330.0,10.54492667311844,True,False,False,False,True,285.0
+JOB-0105,2026-12-09,Jaipur,North,Salesperson 006,Customer 017,Sea,Import,AEJEA,INNSA,384650.0,329300.0,INR,2026-01-10,,Delivered,55350.0,14.38970492655661,True,False,False,False,True,346.0
+JOB-0106,2026-06-10,Ahmedabad,West,Salesperson 007,Customer 040,Sea,Import,GBFXT,INMUN,510460.0,642360.0,INR,2026-10-24,,In transit,-131900.0,-25.839438937428987,False,False,True,False,False,59.0
+JOB-0107,2026-11-17,Bengaluru,South,Salesperson 009,Customer 022,Air,Export,BLR,PVG,224570.0,184120.0,INR,2026-07-12,,Delivered,40450.0,18.012201095426818,True,False,False,False,True,163.0
+JOB-0108,2026-09-14,Delhi,North,Salesperson 015,Customer 053,Sea,Export,INCCU,AEJEA,89850.0,67530.0,INR,2026-09-17,2026-04-11,Delivered,22320.0,24.841402337228715,False,True,False,False,False,
+JOB-0109,2026-07-09,Bhubaneswar,East,Salesperson 022,Customer 010,Sea,Import,VNSGN,INMAA,221730.0,196630.0,INR,2026-09-15,2026-09-12,Delivered,25100.0,11.320073963829882,False,True,False,False,False,
+JOB-0110,2026-10-29,Kolkata,East,Salesperson 021,Customer 054,Sea,Export,INCOK,VNSGN,210290.0,161440.0,INR,2026-06-11,,In transit,48850.0,23.229825479100292,True,False,False,False,True,194.0
+JOB-0111,2026-09-24,Chennai,South,Salesperson 002,Customer 016,Air,Export,CCU,NRT,189230.0,170990.0,INR,2026-01-10,,Delivered,18240.0,9.63906357342916,True,False,False,False,True,346.0
+JOB-0112,2026-04-10,Kolkata,East,Salesperson 021,Customer 015,Sea,Import,DEHAM,INMUN,516510.0,482660.0,INR,2026-10-17,2026-05-12,Delivered,33850.0,6.55360012390854,False,True,False,False,False,
+JOB-0113,2026-07-09,Mumbai,West,Salesperson 004,Customer 055,Sea,Import,USNYC,INMUN,372260.0,314600.0,INR,2026-09-25,2026-06-11,Delivered,57660.0,15.489174233062913,False,True,False,False,False,
+JOB-0114,2026-11-23,Pune,West,Salesperson 001,Customer 031,Air,Export,MAA,SIN,29030.0,22770.0,INR,2026-01-12,,Delivered,6260.0,21.5638994143989,True,False,False,False,True,344.0
+JOB-0115,2026-09-19,Pune,West,Salesperson 019,Customer 056,Air,Import,NRT,DEL,206590.0,185870.0,INR,2026-09-25,,Delivered,20720.0,10.029527082627427,False,False,False,False,True,88.0
+JOB-0116,2026-11-13,Bengaluru,South,Salesperson 010,Customer 057,Sea,Import,AEJEA,INMAA,529300.0,425650.0,INR,2026-01-12,,In transit,103650.0,19.58246740978651,True,False,False,False,True,344.0
+JOB-0117,2026-10-22,Pune,West,Salesperson 001,Customer 054,Sea,Import,USNYC,INVTZ,386660.0,303900.0,INR,2026-11-11,2026-05-12,Delivered,82760.0,21.403817307194952,False,True,False,False,False,
+JOB-0118,2026-10-20,Jaipur,North,Salesperson 013,Customer 044,Air,Export,CCU,LHR,65500.0,59030.0,INR,2026-10-23,,Delivered,6470.0,9.877862595419847,False,False,False,False,True,60.0
+JOB-0119,2026-10-17,Bhubaneswar,East,Salesperson 008,Customer 058,Air,Import,HKG,BOM,161230.0,144700.0,INR,2026-10-20,,Delivered,16530.0,10.252434410469515,False,False,False,False,True,63.0
+JOB-0120,2026-01-11,Bhubaneswar,East,Salesperson 022,Customer 059,Air,Export,DEL,HKG,219360.0,205280.0,INR,2026-11-14,2026-08-12,Delivered,14080.0,6.418672501823488,False,True,False,False,False,
+JOB-0121,2026-11-18,Mumbai,West,Salesperson 004,Customer 060,Sea,Import,DEHAM,INMUN,18146.9,16095.58,AED,2026-08-12,,Delivered,2051.3200000000015,11.303969272988782,True,False,False,False,True,132.0
+JOB-0122,2026-09-28,Ludhiana,North,Salesperson 017,Customer 042,Air,Export,MAA,HKG,172590.0,136730.0,INR,2026-01-10,,Delivered,35860.0,20.777565328234544,True,False,False,False,True,346.0
+JOB-0123,2026-09-21,Guwahati,East,Salesperson 024,Customer 061,Sea,Export,INNSA,VNSGN,233040.0,195490.0,INR,2026-09-30,,Delivered,37550.0,16.11311362856162,False,False,False,False,True,83.0
+JOB-0124,2026-01-11,Bengaluru,South,Salesperson 009,Customer 062,Air,Import,SIN,BLR,1344200.0,125760.0,INR,2026-04-11,,Delivered,1218440.0,90.64424936765361,False,False,False,False,True,255.0
+JOB-0125,2026-12-09,Ahmedabad,West,Salesperson 012,Customer 027,Air,Import,NRT,MAA,276100.0,236610.0,INR,2026-09-21,2026-10-11,Delivered,39490.0,14.302788844621514,True,False,False,False,False,
+JOB-0126,2026-12-10,Pune,North,Salesperson 001,Customer 060,Air,Import,SIN,AMD,59670.0,48360.0,INR,2026-10-31,2026-11-24,Delivered,11310.0,18.954248366013072,True,False,False,False,False,
+JOB-0127,2026-12-11,Mumbai,West,Salesperson 025,Customer 006,Sea,Import,USNYC,INMAA,461040.0,353750.0,INR,2026-11-16,,Delivered,107290.0,23.2712996703106,True,False,False,False,False,36.0
+JOB-0128,2026-04-11,Chennai,South,Salesperson 002,Customer 063,Air,Export,CCU,HKG,197570.0,155260.0,INR,,,Delivered,42310.0,21.41519461456699,False,False,False,True,False,
+JOB-0129,2026-09-13,Ahmedabad,West,Salesperson 012,Customer 064,Sea,Export,INVTZ,DEHAM,558170.0,465000.0,INR,2026-03-10,,Delivered,93170.0,16.692047225755594,True,False,False,False,True,287.0
+JOB-0130,2026-09-17,Bengaluru,South,Salesperson 009,Customer 065,Sea,Export,INMAA,AEJEA,423220.0,339880.0,INR,2026-03-10,2026-10-24,Delivered,83340.0,19.691886016728887,True,False,False,False,False,
+JOB-0131,2026-10-15,Ahmedabad,West,Salesperson 007,Customer 053,Air,Import,FRA,AMD,134350.0,115150.0,INR,2026-03-11,,Delivered,19200.0,14.291030889467807,True,False,False,False,True,286.0
+JOB-0132,2026-10-19,Ahmedabad,West,Salesperson 012,Customer 027,Sea,Export,INCCU,NLRTM,596990.0,508290.0,INR,2026-04-11,2026-03-12,Delivered,88700.0,14.857870316085698,True,True,False,False,False,
+JOB-0133,2026-10-18,Guwahati,East,Salesperson 024,Customer 027,Air,Export,DEL,HKG,148230.0,120510.0,INR,2026-05-11,,Delivered,27720.0,18.70066788099575,True,False,False,False,True,225.0
+JOB-0134,2026-11-20,Kochi,South,Salesperson 016,Customer 039,Air,Import,NRT,MAA,251180.0,211980.0,INR,2026-05-12,,In transit,39200.0,15.606338084242378,True,False,False,False,True,224.0
+JOB-0135,2026-09-22,Delhi,North,Salesperson 015,Customer 022,Sea,Import,SGSIN,INMUN,291760.0,235140.0,INR,2026-06-10,,Delivered,56620.0,19.406361392925692,True,False,False,False,True,195.0
+JOB-0136,2026-10-26,Kolkata,East,Salesperson 005,Customer 046,Sea,Import,VNSGN,INVTZ,534400.0,443010.0,INR,2026-08-11,,In transit,91390.0,17.101422155688624,True,False,False,False,True,133.0
+JOB-0137,2026-09-13,Bhubaneswar,East,Salesperson 022,Customer 036,Sea,Export,INMUN,CNSHA,225410.0,212930.0,INR,2026-03-10,,Delivered,12480.0,5.536577791579788,True,False,False,False,True,287.0
+JOB-0138,2026-09-28,Chennai,South,Salesperson 002,Customer 025,Sea,Import,NLRTM,INCCU,248090.0,186160.0,INR,2026-10-16,,Delivered,61930.0,24.962715143697853,False,False,False,False,True,67.0
+JOB-0139,2026-11-18,Pune,West,Salesperson 019,Customer 066,Sea,Import,NLRTM,INMUN,385300.0,299220.0,INR,2026-02-12,,Delivered,86080.0,22.341032961328835,True,False,False,False,True,313.0
+JOB-0140,2026-10-28,Kolkata,East,Salesperson 021,Customer 012,Air,Export,BOM,JFK,187860.0,157610.0,INR,2026-07-11,,Delivered,30250.0,16.102416693282233,True,False,False,False,True,164.0
+JOB-0141,2026-12-09,Guwahati,East,Salesperson 024,Customer 046,Sea,Import,GBFXT,INMAA,312660.0,296260.0,INR,2026-09-19,2026-06-12,Delivered,16400.0,5.245314399027698,True,True,False,False,False,
+JOB-0142,2026-10-26,Mumbai,West,Salesperson 026,Customer 057,Sea,Import,SGSIN,INCOK,278670.0,240790.0,INR,2026-02-11,,Delivered,37880.0,13.593138838052177,True,False,False,False,True,314.0
+JOB-0143,2026-11-09,Jaipur,North,Salesperson 006,Customer 067,Sea,Export,INVTZ,VNSGN,3053.01,2442.89,USD,2026-09-18,,Delivered,610.1200000000003,19.984212301957747,True,False,False,False,True,95.0
+JOB-0144,2026-01-10,Ludhiana,North,Salesperson 018,Customer 047,Sea,Import,NLRTM,INNSA,303720.0,247350.0,INR,2026-05-10,,Delivered,56370.0,18.559857763729752,False,False,False,False,True,226.0
+JOB-0145,2026-09-17,Delhi,North,Salesperson 015,Customer 050,Sea,Export,INVTZ,NLRTM,433490.0,329650.0,INR,2026-06-10,2026-09-11,Delivered,103840.0,23.954416480195622,True,False,False,False,False,
+JOB-0146,2026-05-09,Jaipur,North,Salesperson 013,Customer 056,Sea,Import,SGSIN,INVTZ,493310.0,408480.0,INR,2026-08-09,2026-01-10,In transit,84830.0,17.19608359854858,False,True,False,False,False,
+JOB-0147,2026-02-10,Bengaluru,South,Salesperson 010,Customer 029,Sea,Export,INNSA,GBFXT,385860.0,344630.0,INR,2026-10-13,,Delivered,41230.0,10.685222619602964,False,False,False,False,True,70.0
+JOB-0148,2026-10-19,Ahmedabad,West,Salesperson 012,Customer 064,Sea,Export,INMAA,GBFXT,478640.0,440060.0,INR,2026-04-11,,Delivered,38580.0,8.06033762326592,True,False,False,False,True,255.0
+JOB-0149,2026-11-09,Ludhiana,North,Salesperson 018,Customer 027,Air,Import,NRT,AMD,244970.0,212500.0,INR,2026-09-15,2026-02-10,Delivered,32470.0,13.25468424705066,True,True,False,False,False,
+JOB-0150,2026-03-10,Chennai,South,Salesperson 002,Customer 052,Sea,Import,NLRTM,INCOK,467480.0,393900.0,INR,2026-10-21,,In transit,73580.0,15.739710789766406,False,False,False,False,True,62.0
+JOB-0151,2026-12-09,Delhi,North,Salesperson 015,Customer 001,Sea,Import,USNYC,INMUN,369630.0,291160.0,INR,2026-02-10,2026-10-18,In transit,78470.0,21.22933744555366,True,False,False,False,False,
+JOB-0152,2026-11-28,Bengaluru,South,Salesperson 010,Customer 030,Sea,Import,NLRTM,INMUN,170730.0,157600.0,INR,,,Delivered,13130.0,7.690505476483336,False,False,False,True,False,
+JOB-0153,2026-11-30,Bengaluru,South,Salesperson 009,Customer 002,Sea,Import,NLRTM,INCOK,201430.0,179600.0,INR,,,Delivered,21830.0,10.83751179069652,False,False,False,True,False,
+JOB-0154,2026-07-10,Ludhiana,North,Salesperson 018,Customer 024,Sea,Export,INNSA,NLRTM,132730.0,106240.0,INR,2026-10-17,,Delivered,26490.0,19.95780908611467,False,False,False,False,True,66.0
+JOB-0155,2026-11-10,Guwahati,East,Salesperson 024,Customer 056,Sea,Import,AEJEA,INCOK,467300.0,358910.0,INR,2026-10-23,,In transit,108390.0,23.194949711106354,True,False,False,False,True,60.0
+JOB-0156,2026-09-10,Pune,West,Salesperson 001,Customer 047,Sea,Export,INCCU,DEHAM,423270.0,356040.0,INR,2026-10-20,2026-09-12,Delivered,67230.0,15.88347863066128,False,True,False,False,False,
+JOB-0157,2026-09-23,Pune,West,Salesperson 001,Customer 035,Sea,Import,NLRTM,INMAA,48400.0,42460.0,INR,2026-02-10,2026-10-25,Delivered,5940.0,12.272727272727273,True,False,False,False,False,
+JOB-0158,2026-04-09,Ludhiana,North,Salesperson 018,Customer 019,Air,Import,PVG,BOM,235480.0,214380.0,INR,2026-09-19,2026-06-10,Delivered,21100.0,8.960421267198914,False,True,False,False,False,
+JOB-0159,2026-11-22,Chennai,South,Salesperson 014,Customer 031,Sea,Export,INMUN,DEHAM,82500.0,76670.0,INR,2026-11-12,,Delivered,5830.0,7.066666666666667,True,False,False,False,False,40.0
+JOB-0160,2026-10-14,Delhi,North,Salesperson 015,Customer 039,Air,Import,PVG,MAA,212730.0,162390.0,INR,2026-10-17,,Delivered,50340.0,23.66379918206177,False,False,False,False,True,66.0
+JOB-0161,2026-12-09,Guwahati,East,Salesperson 003,Customer 025,Sea,Import,GBFXT,INMUN,449230.0,342090.0,INR,2026-09-24,2026-10-26,Delivered,107140.0,23.849698372771186,True,False,False,False,False,
+JOB-0162,2026-11-22,Bengaluru,South,Salesperson 009,Customer 066,Air,Export,AMD,FRA,132780.0,119080.0,INR,2026-11-12,,Delivered,13700.0,10.317818948636843,True,False,False,False,False,40.0
+JOB-0163,2026-09-17,Bhubaneswar,East,Salesperson 008,Customer 015,Sea,Export,INNSA,SGSIN,392550.0,340100.0,INR,2026-09-26,2026-07-12,Delivered,52450.0,13.361355241370527,False,True,False,False,False,
+JOB-0164,2026-12-09,Ahmedabad,West,Salesperson 012,Customer 018,Sea,Export,INCOK,DEHAM,104200.0,79280.0,INR,2026-09-19,2026-10-15,Delivered,24920.0,23.915547024952016,True,False,False,False,False,
+JOB-0165,2026-09-14,Pune,West,Salesperson 001,Customer 068,Sea,Import,VNSGN,INCOK,178040.0,149020.0,INR,2026-09-19,,Delivered,29020.0,16.299707930802068,False,False,False,False,True,94.0
+JOB-0166,2026-11-25,Pune,West,Salesperson 019,Customer 069,Air,Import,FRA,BOM,17930.0,13630.0,INR,2026-04-12,,Delivered,4300.0,23.982152816508645,True,False,False,False,True,254.0
+JOB-0167,2026-10-31,Ludhiana,North,Salesperson 017,Customer 041,Sea,Export,INNSA,AEJEA,215770.0,169570.0,INR,2026-08-11,,Delivered,46200.0,21.411688371877464,True,False,False,False,True,133.0
+JOB-0168,2026-10-09,Jaipur,North,Salesperson 006,Customer 006,Sea,Import,NLRTM,INCOK,196790.0,172640.0,INR,2026-09-14,,Delivered,24150.0,12.271965038873926,True,False,False,False,True,99.0
+JOB-0169,2026-09-23,Mumbai,West,Salesperson 004,Customer 010,Air,Export,CCU,JFK,268800.0,205030.0,INR,2026-03-10,2026-05-11,In transit,63770.0,23.723958333333332,True,False,False,False,False,
+JOB-0170,2026-03-10,Jaipur,North,Salesperson 006,Customer 023,Sea,Export,INMAA,GBFXT,507550.0,535220.0,INR,2026-07-10,,In transit,-27670.0,-5.4516796374741405,False,False,True,False,True,165.0
+JOB-0171,2026-10-17,Chennai,South,Salesperson 002,Customer 070,Air,Export,AMD,DXB,256620.0,193080.0,INR,2026-10-20,,Delivered,63540.0,24.760346036941783,False,False,False,False,True,63.0
+JOB-0172,2026-04-09,Ludhiana,North,Salesperson 017,Customer 004,Sea,Export,INCCU,USNYC,541630.0,489360.0,INR,2026-09-22,,Delivered,52270.0,9.65049941842217,False,False,False,False,True,91.0
+JOB-0173,2026-11-24,Bhubaneswar,East,Salesperson 008,Customer 055,Sea,Export,INNSA,DEHAM,339100.0,260890.0,INR,2026-07-12,,Delivered,78210.0,23.06399292244176,True,False,False,False,True,163.0
+JOB-0174,2026-09-29,Pune,West,Salesperson 019,Customer 002,Sea,Export,INMUN,GBFXT,978.07,843.98,USD,2026-10-15,,Delivered,134.09000000000003,13.709652683345775,False,False,False,False,True,68.0
+JOB-0175,2026-10-26,Bengaluru,South,Salesperson 010,Customer 004,Sea,Import,USNYC,INMAA,275030.0,215210.0,INR,2026-10-11,,Delivered,59820.0,21.75035450678108,True,False,False,False,True,72.0
+JOB-0176,2026-10-17,Kolkata,East,Salesperson 005,Customer 071,Sea,Import,GBFXT,INCOK,369100.0,342760.0,INR,2026-10-28,2026-10-12,Delivered,26340.0,7.136277431590354,False,True,False,False,False,
+JOB-0177,2026-09-20,Jaipur,North,Salesperson 013,Customer 005,Air,Import,NRT,CCU,239760.0,201040.0,INR,2026-09-10,,Delivered,38720.0,16.149482816149483,True,False,False,False,True,103.0
+JOB-0178,2026-05-09,Mumbai,West,Salesperson 004,Customer 049,Sea,Export,INMUN,AEJEA,349600.0,325800.0,INR,2026-09-21,2026-06-11,In transit,23800.0,6.807780320366133,False,True,False,False,False,
+JOB-0179,2026-09-15,Ahmedabad,West,Salesperson 012,Customer 049,Air,Import,JFK,DEL,26730.0,21560.0,INR,2026-09-26,2026-06-11,Delivered,5170.0,19.34156378600823,False,True,False,False,False,
+JOB-0180,2026-11-25,Ahmedabad,West,Salesperson 007,Customer 048,Sea,Export,INCCU,NLRTM,196580.0,171570.0,INR,2026-11-12,,In transit,25010.0,12.722555702512972,True,False,False,False,False,40.0
+JOB-0181,2026-01-10,Bengaluru,South,Salesperson 009,Customer 042,Sea,Export,INCOK,DEHAM,157280.0,117940.0,INR,2026-12-10,2026-11-16,Delivered,39340.0,25.01271617497457,False,True,False,False,False,
+JOB-0182,2026-11-30,Bhubaneswar,East,Salesperson 022,Customer 069,Sea,Import,CNSHA,INCCU,78430.0,59520.0,INR,,,Delivered,18910.0,24.110671936758894,False,False,False,True,False,
+JOB-0183,2026-09-17,Pune,West,Salesperson 019,Customer 006,Air,Import,LHR,DEL,237080.0,204490.0,INR,2026-09-23,2026-05-12,In transit,32590.0,13.74641471233339,False,True,False,False,False,
+JOB-0184,2026-09-19,Jaipur,North,Salesperson 006,Customer 031,Sea,Import,USNYC,INCCU,49080.0,42020.0,INR,2026-05-10,2026-11-14,Delivered,7060.0,14.384678076609617,True,False,False,False,False,
+JOB-0185,2026-10-22,Ludhiana,North,Salesperson 018,Customer 033,Sea,Import,VNSGN,INNSA,278710.0,212560.0,INR,2026-08-11,2026-03-12,In transit,66150.0,23.734347529690357,True,True,False,False,False,
+JOB-0186,2026-10-14,Chennai,South,Salesperson 014,Customer 042,Sea,Import,USNYC,INCCU,5383.98,4235.54,USD,2026-01-11,,Delivered,1148.4399999999996,21.3306884498085,True,False,False,False,True,345.0
+JOB-0187,2026-09-22,Pune,West,Salesperson 001,Customer 071,Air,Export,MAA,FRA,71600.0,67150.0,INR,2026-12-10,2026-11-16,Delivered,4450.0,6.215083798882681,False,True,False,False,False,
+JOB-0188,2026-09-30,Guwahati,East,Salesperson 003,Customer 072,Sea,Import,USNYC,INMAA,153550.0,121680.0,INR,2026-07-10,,Delivered,31870.0,20.75545424943015,True,False,False,False,True,165.0
+JOB-0189,2026-10-29,Bhubaneswar,East,Salesperson 022,Customer 024,Sea,Export,INCOK,VNSGN,533670.0,399390.0,INR,2026-04-11,,Delivered,134280.0,25.16161672943954,True,False,False,False,True,255.0
+JOB-0190,2026-09-21,Bhubaneswar,East,Salesperson 022,Customer 044,Air,Export,BOM,SIN,112930.0,91000.0,INR,2026-02-10,2026-06-12,Delivered,21930.0,19.419109182679538,True,False,False,False,False,
+JOB-0191,2026-11-24,Guwahati,East,Salesperson 024,Customer 006,Air,Import,JFK,BLR,143850.0,122710.0,INR,2026-07-12,,Delivered,21140.0,14.695863746958636,True,False,False,False,True,163.0
+JOB-0192,2026-05-09,Ludhiana,North,Salesperson 018,Customer 052,Sea,Export,INNSA,DEHAM,4834.46,4484.34,USD,2026-09-09,,Delivered,350.1199999999999,7.242173893257983,False,False,False,False,True,104.0
+JOB-0193,2026-12-09,Guwahati,East,Salesperson 024,Customer 031,Air,Import,DXB,BLR,10914.16,10184.51,AED,2026-09-29,2026-12-12,Delivered,729.6499999999996,6.685351873162934,True,False,False,False,False,
+JOB-0194,2026-12-11,Kolkata,East,Salesperson 005,Customer 060,Sea,Export,INCCU,AEJEA,571090.0,522950.0,INR,2026-11-30,,In transit,48140.0,8.429494475476721,True,False,False,False,False,22.0
+JOB-0195,2026-11-30,Guwahati,East,Salesperson 024,Customer 059,Sea,Import,USNYC,INVTZ,128690.0,110120.0,INR,,,Delivered,18570.0,14.430025643018105,False,False,False,True,False,
+JOB-0196,2026-09-17,Mumbai,West,Salesperson 011,Customer 051,Air,Import,NRT,AMD,41210.0,37830.0,INR,2026-09-23,2026-06-12,In transit,3380.0,8.201892744479496,False,True,False,False,False,
+JOB-0197,2026-06-09,Guwahati,East,Salesperson 024,Customer 035,Air,Import,HKG,DEL,38740.0,35800.0,INR,2026-09-23,,Delivered,2940.0,7.589055240061951,False,False,False,False,True,90.0
+JOB-0198,2026-09-29,Bhubaneswar,East,Salesperson 022,Customer 003,Air,Import,DXB,DEL,190810.0,151330.0,INR,2026-03-10,,Delivered,39480.0,20.69073947906294,True,False,False,False,True,287.0
+JOB-0199,2026-10-28,Jaipur,North,Salesperson 006,Customer 053,Sea,Export,INMAA,CNSHA,568260.0,522810.0,INR,2026-03-11,2026-12-12,Delivered,45450.0,7.998099461514095,True,False,False,False,False,
+JOB-0200,2026-10-19,Bhubaneswar,East,Salesperson 022,Customer 004,Sea,Export,INVTZ,AEJEA,153200.0,140910.0,INR,2026-01-11,,Delivered,12290.0,8.02219321148825,True,False,False,False,True,345.0
+JOB-0201,2026-04-09,Jaipur,North,Salesperson 006,Customer 029,Sea,Export,INCOK,VNSGN,551030.0,410820.0,INR,2026-09-09,,In transit,140210.0,25.445075585721284,False,False,False,False,True,104.0
+JOB-0202,2026-10-21,Ludhiana,North,Salesperson 017,Customer 033,Air,Import,SIN,DEL,121360.0,114960.0,INR,2026-04-11,,Delivered,6400.0,5.273566249176005,True,False,False,False,True,255.0
+JOB-0203,2026-11-18,Bhubaneswar,East,Salesperson 022,Customer 017,Sea,Export,INVTZ,DEHAM,250740.0,214340.0,INR,2026-04-12,,In transit,36400.0,14.517029592406477,True,False,False,False,True,254.0
+JOB-0204,2026-11-28,Kochi,South,Salesperson 020,Customer 020,Sea,Export,INMAA,USNYC,434790.0,350690.0,INR,2026-09-12,,Delivered,84100.0,19.34267117459003,True,False,False,False,True,101.0
+JOB-0205,2026-09-30,Bengaluru,South,Salesperson 010,Customer 073,Sea,Export,INCOK,VNSGN,391890.0,301080.0,INR,2026-04-10,,Delivered,90810.0,23.172318762918167,True,False,False,False,True,256.0
+JOB-0206,2026-10-09,Guwahati,East,Salesperson 024,Customer 073,Air,Import,NRT,CCU,135300.0,118130.0,INR,2026-09-23,2026-12-11,Delivered,17170.0,12.690317812269031,True,False,False,False,False,
+JOB-0207,2026-09-27,Ahmedabad,West,Salesperson 012,Customer 056,Air,Import,DXB,CCU,221500.0,185280.0,INR,2026-10-16,2026-09-12,In transit,36220.0,16.35214446952596,False,True,False,False,False,
+JOB-0208,2026-09-22,Guwahati,East,Salesperson 024,Customer 028,Sea,Export,INVTZ,SGSIN,1745.9,1621.93,USD,2026-09-25,2026-03-12,Delivered,123.97000000000003,7.100635775244861,False,True,False,False,False,
+JOB-0209,2026-11-09,Pune,West,Salesperson 001,Customer 074,Sea,Export,INMUN,SGSIN,586570.0,552620.0,INR,2026-01-10,,In transit,33950.0,5.787885503861432,True,False,False,False,True,346.0
+JOB-0210,2026-10-13,Jaipur,North,Salesperson 013,Customer 021,Air,Import,SIN,BLR,115260.0,98320.0,INR,2026-10-23,,In transit,16940.0,14.697206316154782,False,False,False,False,True,60.0
+JOB-0211,2026-11-28,Ahmedabad,West,Salesperson 012,Customer 024,Sea,Export,INCCU,CNSHA,526090.0,418000.0,INR,2026-04-12,,In transit,108090.0,20.545914197190594,True,False,False,False,True,254.0
+JOB-0212,2026-12-11,Guwahati,East,Salesperson 003,Customer 075,Air,Import,JFK,AMD,256760.0,206540.0,INR,2026-11-26,,Delivered,50220.0,19.559121358467053,True,False,False,False,False,26.0
+JOB-0213,2026-12-10,Kochi,South,Salesperson 016,Customer 007,Sea,Import,USNYC,INMAA,3949.16,3708.8,USD,2026-01-11,2026-11-24,Delivered,240.35999999999967,6.086357605161596,True,False,False,False,False,
+JOB-0214,2026-03-11,Pune,West,Salesperson 019,Customer 034,Air,Import,HKG,DEL,270530.0,253280.0,INR,2026-10-11,,In transit,17250.0,6.376372306213729,False,False,False,False,True,72.0
+JOB-0215,2026-09-30,Ludhiana,North,Salesperson 017,Customer 036,Sea,Export,INMAA,AEJEA,269300.0,208710.0,INR,2026-05-10,,Delivered,60590.0,22.499071667285556,True,False,False,False,True,226.0
+JOB-0216,2026-11-11,Mumbai,West,Salesperson 027,Customer 022,Sea,Export,INCOK,VNSGN,111600.0,103080.0,INR,2026-11-25,2026-11-12,Delivered,8520.0,7.634408602150537,False,True,False,False,False,
+JOB-0217,2026-06-09,Kochi,South,Salesperson 020,Customer 037,Sea,Import,VNSGN,INCOK,395980.0,374600.0,INR,2026-09-09,2026-02-10,Delivered,21380.0,5.3992625890196475,False,True,False,False,False,
+JOB-0218,2026-10-25,Mumbai,West,Salesperson 004,Customer 012,Sea,Export,INVTZ,DEHAM,541470.0,497520.0,INR,2026-03-11,,Delivered,43950.0,8.116793174137072,True,False,False,False,True,286.0
+JOB-0219,2026-01-10,Chennai,South,Salesperson 002,Customer 032,Air,Export,MAA,SIN,99770.0,91840.0,INR,2026-10-18,,Delivered,7930.0,7.948281046406736,False,False,False,False,True,65.0
+JOB-0220,2026-01-10,Bhubaneswar,East,Salesperson 008,Customer 013,Air,Export,BLR,SIN,185950.0,167800.0,INR,2026-10-16,,Delivered,18150.0,9.760688357085238,False,False,False,False,True,67.0
+JOB-0221,2026-10-20,Chennai,South,Salesperson 002,Customer 058,Air,Export,AMD,SIN,98750.0,77120.0,INR,2026-08-11,,Delivered,21630.0,21.90379746835443,True,False,False,False,True,133.0
+JOB-0222,2026-11-09,Bhubaneswar,East,Salesperson 008,Customer 009,Air,Import,SIN,DEL,299080.0,250380.0,INR,2026-09-26,2026-10-13,Delivered,48700.0,16.283268690651333,True,False,False,False,False,
+JOB-0223,2026-10-13,Kochi,South,Salesperson 020,Customer 076,Sea,Import,CNSHA,INVTZ,508870.0,467210.0,INR,2026-10-21,,Delivered,41660.0,8.18676675771808,False,False,False,False,True,62.0
+JOB-0224,2026-09-25,Mumbai,West,Salesperson 004,Customer 001,Air,Import,DXB,BLR,232440.0,218720.0,INR,2026-09-10,,In transit,13720.0,5.902598520048184,True,False,False,False,True,103.0
+JOB-0225,2026-01-09,Ludhiana,North,Salesperson 018,Customer 001,Air,Import,DXB,AMD,269500.0,237170.0,INR,2026-09-14,,Delivered,32330.0,11.996289424860853,False,False,False,False,True,99.0
+JOB-0226,2026-09-14,Bengaluru,South,Salesperson 010,Customer 072,Sea,Import,AEJEA,INMUN,332760.0,311940.0,INR,2026-09-28,,Delivered,20820.0,6.256761630003606,False,False,False,False,True,85.0
+JOB-0227,2026-11-09,Pune,West,Salesperson 001,Customer 016,Sea,Import,USNYC,INCOK,119150.0,103600.0,INR,2026-09-21,2026-08-12,Delivered,15550.0,13.050776332354175,True,True,False,False,False,
+JOB-0228,2026-10-26,Guwahati,East,Salesperson 003,Customer 017,Air,Export,BLR,NRT,97450.0,81880.0,INR,2026-03-11,,Delivered,15570.0,15.977424320164188,True,False,False,False,True,286.0
+JOB-0229,2026-09-14,Chennai,South,Salesperson 014,Customer 033,Sea,Import,CNSHA,INCCU,359970.0,340410.0,INR,2026-09-19,2026-09-11,Delivered,19560.0,5.433786148845737,False,True,False,False,False,
+JOB-0230,2026-09-02,Pune,West,Salesperson 019,Customer 007,Air,Import,FRA,BOM,145710.0,134000.0,INR,2026-05-09,2026-11-22,Delivered,11710.0,8.036510877770915,True,False,False,False,False,
+JOB-0231,2026-10-07,Pune,West,Salesperson 001,Customer 042,Sea,Import,VNSGN,INCCU,315040.0,293350.0,INR,2026-10-15,,Delivered,21690.0,6.884840020314881,False,False,False,False,True,68.0
+JOB-0232,2026-10-14,Bengaluru,South,Salesperson 010,Customer 045,Air,Import,SIN,AMD,79080.0,61950.0,INR,2026-10-20,,Delivered,17130.0,21.661608497723826,False,False,False,False,True,63.0
+JOB-0233,2026-10-14,Kolkata,East,Salesperson 005,Customer 028,Sea,Export,INVTZ,AEJEA,597840.0,503940.0,INR,2026-10-22,,In transit,93900.0,15.706543556804498,False,False,False,False,True,61.0
+JOB-0234,2026-10-27,Delhi,North,Salesperson 023,Customer 071,Air,Export,BOM,SIN,62410.0,50110.0,INR,2026-09-11,,Delivered,12300.0,19.708380067296908,True,False,False,False,True,102.0
+JOB-0235,2026-10-28,Kolkata,East,Salesperson 005,Customer 013,Sea,Import,VNSGN,INMAA,223870.0,196670.0,INR,2026-04-11,,Delivered,27200.0,12.149908428998971,True,False,False,False,True,255.0
+JOB-0236,2026-11-09,Pune,West,Salesperson 019,Customer 001,Air,Import,FRA,BOM,122650.0,97890.0,INR,2026-09-21,2026-10-18,Delivered,24760.0,20.1875254790053,True,False,False,False,False,
+JOB-0237,2026-09-20,Bhubaneswar,East,Salesperson 008,Customer 041,Air,Export,BOM,JFK,30550.0,23780.0,INR,2026-09-28,2026-07-12,Delivered,6770.0,22.16039279869067,False,True,False,False,False,
+JOB-0238,2026-09-26,Bhubaneswar,East,Salesperson 008,Customer 077,Air,Export,BLR,LHR,5888.5,4668.14,AED,2026-10-16,2026-02-11,Delivered,1220.3599999999997,20.72446293623163,False,True,False,False,False,
+JOB-0239,2026-11-22,Chennai,South,Salesperson 014,Customer 006,Air,Export,AMD,FRA,283820.0,231250.0,INR,2026-07-12,,Delivered,52570.0,18.52230286801494,True,False,False,False,True,163.0
+JOB-0240,2026-12-10,Mumbai,West,Salesperson 028,Customer 052,Sea,Export,INCCU,AEJEA,588240.0,471450.0,INR,2026-10-31,,Delivered,116790.0,19.854141166870665,True,False,False,False,False,52.0
+JOB-0241,2026-07-09,Ludhiana,North,Salesperson 018,Customer 075,Sea,Import,GBFXT,INMUN,564620.0,454000.0,INR,2026-09-15,,Delivered,110620.0,19.59193794056179,False,False,False,False,True,98.0
+JOB-0242,2026-08-11,Chennai,South,Salesperson 014,Customer 075,Sea,Export,INCOK,AEJEA,494460.0,3771900.0,INR,2026-11-25,,Delivered,-3277440.0,-662.8321805606116,False,False,True,False,False,27.0
+JOB-0243,2026-09-23,Guwahati,East,Salesperson 024,Customer 057,Air,Import,PVG,AMD,259180.0,231380.0,INR,2026-01-10,,Delivered,27800.0,10.726136275947217,True,False,False,False,True,346.0
+JOB-0244,2026-09-20,Bhubaneswar,East,Salesperson 008,Customer 002,Sea,Import,CNSHA,INVTZ,517710.0,414710.0,INR,2026-05-10,,Delivered,103000.0,19.89530818411852,True,False,False,False,True,226.0
+JOB-0245,2026-09-23,Kochi,South,Salesperson 016,Customer 026,Sea,Import,NLRTM,INCOK,196160.0,155640.0,INR,2026-07-10,2026-12-15,Delivered,40520.0,20.656606851549757,True,False,False,False,False,
+JOB-0246,2026-09-27,Guwahati,East,Salesperson 003,Customer 056,Air,Export,AMD,DXB,55780.0,44450.0,INR,2026-07-10,,Delivered,11330.0,20.31193976335604,True,False,False,False,True,165.0
+JOB-0247,2026-09-30,Guwahati,East,Salesperson 024,Customer 073,Air,Import,HKG,BOM,254020.0,206140.0,INR,2026-10-15,,In transit,47880.0,18.84890953468231,False,False,False,False,True,68.0
+JOB-0248,2026-10-17,Bengaluru,South,Salesperson 010,Customer 031,Air,Import,LHR,BLR,123580.0,104190.0,INR,2026-02-11,,In transit,19390.0,15.690241139342936,True,False,False,False,True,314.0
+JOB-0249,2026-10-14,Kochi,South,Salesperson 020,Customer 026,Air,Export,BOM,PVG,30980.0,28050.0,INR,2026-10-20,,Delivered,2930.0,9.45771465461588,False,False,False,False,True,63.0
+JOB-0250,2026-12-10,Bhubaneswar,East,Salesperson 008,Customer 077,Air,Export,BLR,SIN,223580.0,202870.0,INR,2026-10-27,,Delivered,20710.0,9.262903658645676,True,False,False,False,False,56.0
+JOB-0251,2026-10-27,Pune,West,Salesperson 019,Customer 067,Sea,Export,INMUN,NLRTM,183380.0,165120.0,INR,2026-09-11,,In transit,18260.0,9.957465372450649,True,False,False,False,True,102.0
+JOB-0252,2026-10-16,Ludhiana,North,Salesperson 018,Customer 020,Sea,Export,INVTZ,USNYC,166280.0,130960.0,INR,2026-07-10,2026-11-23,Delivered,35320.0,21.241279769064228,True,False,False,False,False,
+JOB-0253,2026-09-26,Bhubaneswar,East,Salesperson 022,Customer 064,Sea,Export,INMUN,VNSGN,204060.0,177840.0,INR,,,Delivered,26220.0,12.849162011173185,False,False,False,True,False,
+JOB-0254,2026-10-09,Ludhiana,North,Salesperson 017,Customer 064,Air,Import,DXB,MAA,160490.0,122610.0,INR,2026-09-24,2026-10-27,Delivered,37880.0,23.60271668016699,True,False,False,False,False,
+JOB-0255,2026-11-20,Pune,West,Salesperson 001,Customer 076,Sea,Import,CNSHA,INVTZ,432150.0,393780.0,INR,2026-10-12,,In transit,38370.0,8.878861506421382,True,False,False,False,True,71.0
+JOB-0256,2026-11-15,Chennai,South,Salesperson 002,Customer 054,Sea,Import,GBFXT,INCCU,7126.14,6157.71,USD,2026-03-12,,Delivered,968.4300000000003,13.58982562789954,True,False,False,False,True,285.0
+JOB-0257,2026-12-11,Chennai,South,Salesperson 014,Customer 047,Air,Import,LHR,CCU,265580.0,222200.0,INR,2026-11-17,,Delivered,43380.0,16.33406129979667,True,False,False,False,False,35.0
+JOB-0258,2026-09-25,Bhubaneswar,East,Salesperson 022,Customer 041,Sea,Import,CNSHA,INMUN,54200.0,51450.0,INR,2026-10-10,,Delivered,2750.0,5.07380073800738,False,False,False,False,True,73.0
+JOB-0259,2026-11-29,Chennai,South,Salesperson 002,Customer 032,Air,Export,CCU,JFK,17910.0,13730.0,INR,2026-02-12,,Delivered,4180.0,23.33891680625349,True,False,False,False,True,313.0
+JOB-0260,2026-11-13,Ludhiana,North,Salesperson 018,Customer 008,Sea,Import,GBFXT,INCOK,42600.0,33090.0,INR,2026-03-12,,Delivered,9510.0,22.323943661971832,True,False,False,False,True,285.0
+JOB-0261,2026-11-20,Ludhiana,North,Salesperson 018,Customer 052,Air,Import,HKG,BLR,105670.0,86690.0,INR,2026-10-12,,Delivered,18980.0,17.961578499100973,True,False,False,False,True,71.0
+JOB-0262,2026-01-11,Bengaluru,South,Salesperson 009,Customer 031,Air,Export,MAA,JFK,260910.0,243080.0,INR,2026-11-20,2026-10-12,In transit,17830.0,6.833774098348089,False,True,False,False,False,
+JOB-0263,2026-09-29,Jaipur,North,Salesperson 006,Customer 041,Sea,Import,CNSHA,INVTZ,432670.0,398900.0,INR,2026-03-10,2026-03-12,Delivered,33770.0,7.805024614602353,True,False,False,False,False,
+JOB-0264,2026-10-11,Ludhiana,North,Salesperson 017,Customer 069,Sea,Import,USNYC,INMUN,497390.0,402500.0,INR,2026-11-14,2026-08-12,In transit,94890.0,19.07758499366694,False,True,False,False,False,
+JOB-0265,2026-09-25,Mumbai,West,Salesperson 027,Customer 060,Sea,Import,NLRTM,INMAA,90380.0,78520.0,INR,2026-05-10,,Delivered,11860.0,13.122372206240318,True,False,False,False,True,226.0
+JOB-0266,2026-12-09,Kolkata,East,Salesperson 021,Customer 030,Air,Import,FRA,BLR,238330.0,195500.0,INR,2026-09-28,2026-09-11,Delivered,42830.0,17.970880711618346,True,True,False,False,False,
+JOB-0267,2026-02-09,Bengaluru,South,Salesperson 009,Customer 003,Air,Export,MAA,PVG,9164.6,7511.95,AED,2026-09-16,2026-03-11,Delivered,1652.6500000000005,18.032974707024863,False,True,False,False,False,
+JOB-0268,2026-10-21,Guwahati,East,Salesperson 024,Customer 048,Air,Export,DEL,DXB,97610.0,91540.0,INR,2026-01-11,,Delivered,6070.0,6.218625140866715,True,False,False,False,True,345.0
+JOB-0269,2026-09-24,Delhi,North,Salesperson 015,Customer 034,Sea,Export,INMAA,GBFXT,431780.0,379830.0,INR,2026-07-10,2026-10-25,In transit,51950.0,12.0315901616564,True,False,False,False,False,
+JOB-0270,2026-10-27,Bengaluru,South,Salesperson 009,Customer 031,Air,Export,MAA,NRT,1678.32,1256.19,AED,2026-09-11,2026-11-27,Delivered,422.1299999999999,25.151937651937644,True,False,False,False,False,
+JOB-0271,2026-09-26,Guwahati,East,Salesperson 003,Customer 021,Sea,Import,USNYC,INVTZ,181400.0,150900.0,INR,2026-05-10,2026-12-14,Delivered,30500.0,16.81367144432194,True,False,False,False,False,
+JOB-0272,2026-11-14,Chennai,South,Salesperson 002,Customer 036,Air,Import,SIN,AMD,27970.0,25680.0,INR,2026-03-12,,Delivered,2290.0,8.187343582409724,True,False,False,False,True,285.0
+JOB-0273,2026-10-14,Bengaluru,South,Salesperson 010,Customer 032,Sea,Export,INCCU,GBFXT,56070.0,51510.0,INR,2026-10-23,2026-10-12,Delivered,4560.0,8.132691278758694,False,True,False,False,False,
+JOB-0274,2026-12-11,Kochi,South,Salesperson 020,Customer 044,Air,Export,AMD,DXB,260200.0,213390.0,INR,2026-11-16,2026-12-12,Delivered,46810.0,17.99000768639508,True,False,False,False,False,
+JOB-0275,2026-10-27,Bhubaneswar,East,Salesperson 008,Customer 009,Sea,Import,VNSGN,INVTZ,4017.83,3487.71,USD,2026-08-11,,Delivered,530.1199999999999,13.19418691184047,True,False,False,False,True,133.0
+JOB-0276,2026-10-20,Mumbai,West,Salesperson 004,Customer 016,Sea,Import,GBFXT,INCOK,60150.0,53000.0,INR,2026-02-11,,Delivered,7150.0,11.886949293433084,True,False,False,False,True,314.0
+JOB-0277,2026-09-26,Mumbai,West,Salesperson 026,Customer 066,Air,Import,NRT,BOM,89610.0,82340.0,INR,2026-12-10,2026-11-15,Delivered,7270.0,8.11293382434996,False,True,False,False,False,
+JOB-0278,2026-09-15,Guwahati,East,Salesperson 024,Customer 002,Sea,Export,INCOK,GBFXT,787.59,587.71,USD,2026-05-10,,In transit,199.88,25.378686880229562,True,False,False,False,True,226.0
+JOB-0279,2026-09-14,Bhubaneswar,East,Salesperson 022,Customer 020,Sea,Export,INCOK,NLRTM,126680.0,111080.0,INR,2026-04-10,2026-04-12,Delivered,15600.0,12.314493211240922,True,False,False,False,False,
+JOB-0280,2026-06-10,Kochi,South,Salesperson 020,Customer 030,Sea,Import,GBFXT,INNSA,64690.0,52400.0,INR,2026-10-17,,Delivered,12290.0,18.998299582624824,False,False,False,False,True,66.0
+JOB-0281,2026-08-09,Kolkata,East,Salesperson 005,Customer 027,Sea,Export,INMAA,NLRTM,209790.0,167890.0,INR,2026-09-19,2026-08-10,In transit,41900.0,19.97235330568664,False,True,False,False,False,
+JOB-0282,2026-10-20,Bhubaneswar,East,Salesperson 008,Customer 014,Air,Export,CCU,HKG,32840.0,24680.0,INR,2026-04-11,2026-11-28,In transit,8160.0,24.84774665042631,True,False,False,False,False,
+JOB-0283,2026-10-27,Kolkata,East,Salesperson 021,Customer 029,Sea,Import,USNYC,INMAA,502640.0,397910.0,INR,2026-07-11,,Delivered,104730.0,20.835985993951933,True,False,False,False,True,164.0
+JOB-0284,2026-09-28,Kochi,South,Salesperson 016,Customer 042,Sea,Export,INMAA,AEJEA,10237.61,9223.01,AED,2026-05-10,2026-11-26,Delivered,1014.6000000000004,9.910516224001503,True,False,False,False,False,
+JOB-0285,2026-09-23,Kochi,South,Salesperson 016,Customer 037,Air,Export,AMD,FRA,91320.0,108510.0,INR,2026-03-10,2026-07-11,In transit,-17190.0,-18.823915900131404,True,False,True,False,False,
+JOB-0286,2026-11-21,Ahmedabad,West,Salesperson 007,Customer 065,Sea,Import,AEJEA,INMUN,3811.2,3534.82,USD,2026-08-12,,Delivered,276.37999999999965,7.251784214945416,True,False,False,False,True,132.0
+JOB-0287,2026-09-13,Delhi,North,Salesperson 015,Customer 032,Air,Export,AMD,FRA,11163.72,8955.75,AED,2026-09-25,,Delivered,2207.9699999999993,19.778084724446686,False,False,False,False,True,88.0
+JOB-0288,2026-10-14,Bengaluru,South,Salesperson 009,Customer 042,Air,Export,BLR,HKG,1415300.0,123900.0,INR,2026-10-20,2026-08-11,Delivered,1291400.0,91.24567229562636,False,True,False,False,False,
+JOB-0289,2026-09-24,Mumbai,West,Salesperson 004,Customer 078,Sea,Import,AEJEA,INNSA,165390.0,134520.0,INR,2026-09-29,,Delivered,30870.0,18.664973698530744,False,False,False,False,True,84.0
+JOB-0290,2026-11-18,Mumbai,West,Salesperson 011,Customer 079,Sea,Export,INMAA,GBFXT,1740.0,1457.35,USD,2026-02-12,,Delivered,282.6500000000001,16.244252873563223,True,False,False,False,True,313.0
+JOB-0291,2026-12-10,Ahmedabad,West,Salesperson 007,Customer 073,Air,Import,LHR,CCU,125440.0,109540.0,INR,2026-10-31,,Delivered,15900.0,12.675382653061224,True,False,False,False,False,52.0
+JOB-0292,2026-06-10,Delhi,North,Salesperson 015,Customer 066,Air,Export,BOM,DXB,181640.0,149510.0,INR,2026-10-10,,Delivered,32130.0,17.688835058357192,False,False,False,False,True,73.0
+JOB-0293,2026-05-10,Ludhiana,North,Salesperson 017,Customer 024,Sea,Import,USNYC,INNSA,339390.0,289120.0,INR,2026-09-10,,Delivered,50270.0,14.811868352043373,False,False,False,False,True,103.0
+JOB-0294,2026-11-28,Jaipur,North,Salesperson 013,Customer 030,Sea,Import,USNYC,INCOK,164470.0,1400000.0,INR,2026-12-12,,In transit,-1235530.0,-751.2190673071077,False,False,True,False,False,10.0
+JOB-0295,2026-11-16,Kochi,South,Salesperson 016,Customer 037,Air,Import,FRA,CCU,204040.0,172270.0,INR,2026-06-12,,Delivered,31770.0,15.570476377180945,True,False,False,False,True,193.0
+JOB-0296,2026-09-26,Bhubaneswar,East,Salesperson 022,Customer 069,Sea,Export,INCOK,VNSGN,155170.0,143420.0,INR,2026-08-10,,Delivered,11750.0,7.572340014177999,True,False,False,False,True,134.0
+JOB-0297,2026-06-11,Guwahati,East,Salesperson 003,Customer 067,Sea,Export,INVTZ,AEJEA,360000.0,317010.0,INR,2026-11-22,2026-09-12,In transit,42990.0,11.941666666666666,False,True,False,False,False,
+JOB-0298,2026-09-10,Kolkata,East,Salesperson 005,Customer 014,Sea,Import,SGSIN,INVTZ,83640.0,65690.0,INR,2026-10-15,,Delivered,17950.0,21.46102343376375,False,False,False,False,True,68.0
+JOB-0299,2026-10-19,Bengaluru,South,Salesperson 009,Customer 036,Sea,Export,INCOK,USNYC,422770.0,347480.0,INR,2026-07-11,,Delivered,75290.0,17.80873761146723,True,False,False,False,True,164.0
+JOB-0300,2026-09-20,Ahmedabad,West,Salesperson 007,Customer 031,Sea,Import,VNSGN,INCOK,191700.0,239840.0,INR,2026-09-28,,Delivered,-48140.0,-25.112154407929054,False,False,True,False,True,85.0
+JOB-0301,2026-09-21,Pune,West,Salesperson 001,Customer 059,Sea,Import,CNSHA,INVTZ,317990.0,258460.0,INR,2026-02-10,2026-02-11,Delivered,59530.0,18.720714487876975,True,False,False,False,False,
+JOB-0302,2026-10-22,Pune,West,Salesperson 001,Customer 080,Sea,Export,INVTZ,VNSGN,55670.0,52650.0,INR,2026-08-11,,Delivered,3020.0,5.424824860786779,True,False,False,False,True,133.0
+JOB-0303,2026-12-10,Pune,West,Salesperson 019,Customer 058,Sea,Export,INVTZ,AEJEA,460610.0,416330.0,INR,2026-10-27,2026-11-24,Delivered,44280.0,9.613338833286294,True,False,False,False,False,
+JOB-0304,2026-11-26,Kochi,South,Salesperson 020,Customer 036,Sea,Export,INVTZ,GBFXT,458960.0,356400.0,INR,2026-11-12,,Delivered,102560.0,22.346173958514903,True,False,False,False,False,40.0
+JOB-0305,2026-11-27,Bengaluru,South,Salesperson 009,Customer 071,Air,Export,MAA,LHR,268690.0,255220.0,INR,2026-11-12,,In transit,13470.0,5.013212252037664,True,False,False,False,False,40.0
+JOB-0306,2026-06-10,Chennai,South,Salesperson 002,Customer 022,Air,Export,BLR,HKG,255150.0,198960.0,INR,2026-10-17,,In transit,56190.0,22.022339800117578,False,False,False,False,True,66.0
+JOB-0307,2026-09-25,Guwahati,East,Salesperson 003,Customer 019,Air,Import,SIN,BLR,177710.0,168630.0,INR,2026-10-15,,Delivered,9080.0,5.109447977041246,False,False,False,False,True,68.0
+JOB-0308,2026-12-09,Bengaluru,South,Salesperson 009,Customer 021,Sea,Export,INCCU,CNSHA,105050.0,85940.0,INR,2026-09-20,,Delivered,19110.0,18.191337458353164,True,False,False,False,True,93.0
+JOB-0309,2026-09-23,Chennai,South,Salesperson 014,Customer 065,Air,Import,JFK,BLR,271490.0,242710.0,INR,2026-01-10,2026-10-28,Delivered,28780.0,10.600758775645511,True,False,False,False,False,
+JOB-0310,2026-03-10,Kolkata,East,Salesperson 005,Customer 027,Air,Import,JFK,BLR,27650.0,22990.0,INR,,,Delivered,4660.0,16.853526220614828,False,False,False,True,False,
+JOB-0311,2026-07-09,Bhubaneswar,East,Salesperson 008,Customer 030,Sea,Export,INCOK,DEHAM,297240.0,233150.0,INR,2026-09-25,,Delivered,64090.0,21.56170098237115,False,False,False,False,True,88.0
+JOB-0312,2026-10-09,Guwahati,East,Salesperson 003,Customer 041,Sea,Import,USNYC,INCCU,444730.0,383130.0,INR,2026-09-23,2026-05-12,Delivered,61600.0,13.851100667820926,True,True,False,False,False,
+JOB-0313,2026-10-23,Ahmedabad,West,Salesperson 012,Customer 023,Sea,Export,INCCU,VNSGN,423430.0,350300.0,INR,2026-10-11,,In transit,73130.0,17.270859410055973,True,False,False,False,True,72.0
+JOB-0314,2026-01-09,Mumbai,West,Salesperson 011,Customer 016,Sea,Import,CNSHA,INNSA,360720.0,296780.0,INR,2026-06-09,2026-04-11,Delivered,63940.0,17.725659791528056,False,True,False,False,False,
+JOB-0315,2026-11-27,Chennai,South,Salesperson 014,Customer 011,Sea,Export,INCOK,SGSIN,579920.0,535650.0,INR,2026-11-12,,Delivered,44270.0,7.633811560215202,True,False,False,False,False,40.0
+JOB-0316,2026-11-10,Guwahati,East,Salesperson 003,Customer 036,Sea,Import,GBFXT,INMAA,391010.0,362220.0,INR,2026-10-31,2026-11-23,Delivered,28790.0,7.362983043911921,True,False,False,False,False,
+JOB-0317,2026-09-16,Kolkata,East,Salesperson 021,Customer 068,Sea,Import,DEHAM,INMUN,147990.0,110430.0,INR,2026-05-10,,Delivered,37560.0,25.38009324954389,True,False,False,False,True,226.0
+JOB-0318,2026-07-09,Guwahati,East,Salesperson 003,Customer 027,Air,Import,LHR,AMD,7401.33,5550.44,AED,2026-09-16,2026-08-12,Delivered,1850.8900000000003,25.00753242998218,False,True,False,False,False,
+JOB-0319,2026-12-11,Mumbai,West,Salesperson 025,Customer 018,Sea,Export,INCOK,NLRTM,351630.0,332720.0,INR,2026-11-20,,Delivered,18910.0,5.37781190455877,True,False,False,False,False,32.0
+JOB-0320,2026-07-10,Jaipur,North,Salesperson 006,Customer 050,Sea,Export,INMAA,VNSGN,471670.0,418260.0,INR,2026-11-10,2026-06-11,Delivered,53410.0,11.323594886255222,False,True,False,False,False,
+JOB-0321,2026-10-15,Chennai,South,Salesperson 002,Customer 053,Air,Export,AMD,LHR,17250.0,13780.0,INR,2026-10-22,,Delivered,3470.0,20.115942028985508,False,False,False,False,True,61.0
+JOB-0322,2026-09-14,Pune,West,Salesperson 019,Customer 062,Sea,Export,INCCU,GBFXT,54710.0,44550.0,INR,2026-09-27,,Delivered,10160.0,18.57064522025224,False,False,False,False,True,86.0
+JOB-0323,2026-09-20,Chennai,South,Salesperson 014,Customer 019,Sea,Export,INVTZ,SGSIN,43900.0,41230.0,INR,2026-01-10,2026-12-13,In transit,2670.0,6.0820045558086555,True,False,False,False,False,
+JOB-0324,2026-09-25,Chennai,South,Salesperson 014,Customer 046,Air,Export,BOM,SIN,246420.0,195540.0,INR,2026-10-15,2026-04-12,Delivered,50880.0,20.647674701728754,False,True,False,False,False,
+JOB-0325,2026-05-10,Guwahati,East,Salesperson 003,Customer 035,Air,Import,JFK,BLR,6159.73,4595.58,AED,2026-10-20,,Delivered,1564.1499999999996,25.39315846636135,False,False,False,False,True,63.0
+JOB-0326,2026-12-11,Jaipur,North,Salesperson 013,Customer 033,Air,Export,AMD,DXB,8657.52,7270.8,AED,2026-11-24,,Delivered,1386.7200000000003,16.01752002883043,True,False,False,False,False,28.0
+JOB-0327,2026-09-15,Kochi,South,Salesperson 020,Customer 058,Sea,Export,INCCU,VNSGN,420970.0,374900.0,INR,2026-04-10,2026-10-26,Delivered,46070.0,10.943772715395395,True,False,False,False,False,
+JOB-0328,2026-09-29,Pune,West,Salesperson 001,Customer 003,Air,Import,DXB,MAA,38780.0,34330.0,INR,2026-10-10,2026-05-11,Delivered,4450.0,11.47498710675606,False,True,False,False,False,
+JOB-0329,2026-09-24,Chennai,South,Salesperson 014,Customer 024,Sea,Import,NLRTM,INCOK,174240.0,197320.0,INR,2026-10-14,,Delivered,-23080.0,-13.246097337006427,False,False,True,False,True,69.0
+JOB-0330,2026-09-22,Delhi,North,Salesperson 023,Customer 065,Sea,Import,NLRTM,INCOK,691300.0,54620.0,INR,2026-09-10,,Delivered,636680.0,92.09894401851584,True,False,False,False,True,103.0
+JOB-0331,2026-06-10,Delhi,North,Salesperson 015,Customer 072,Sea,Import,USNYC,INMUN,100140.0,79120.0,INR,2026-10-21,2026-04-12,Delivered,21020.0,20.99061314160176,False,True,False,False,False,
+JOB-0332,2026-11-19,Mumbai,West,Salesperson 028,Customer 030,Air,Export,BLR,SIN,79610.0,68310.0,INR,2026-02-12,,Delivered,11300.0,14.194196708956161,True,False,False,False,True,313.0
+JOB-0333,2026-07-09,Kolkata,East,Salesperson 021,Customer 030,Air,Import,LHR,CCU,46630.0,38090.0,INR,2026-09-21,,Delivered,8540.0,18.314389877761098,False,False,False,False,True,92.0
+JOB-0334,2026-12-11,Ludhiana,North,Salesperson 018,Customer 080,Air,Export,BLR,FRA,93460.0,69860.0,INR,2026-01-12,,Delivered,23600.0,25.251444468221703,True,False,False,False,True,344.0
+JOB-0335,2026-10-18,Bengaluru,South,Salesperson 009,Customer 073,Sea,Import,VNSGN,INCCU,413910.0,3403000.0,INR,2026-10-24,,Delivered,-2989090.0,-722.1594066342925,False,False,True,False,False,59.0
+JOB-0336,2026-09-24,Chennai,South,Salesperson 014,Customer 038,Air,Import,LHR,CCU,22740.0,17110.0,INR,2026-07-10,2026-02-12,Delivered,5630.0,24.758135444151275,True,True,False,False,False,
+JOB-0337,2026-11-18,Ludhiana,North,Salesperson 018,Customer 066,Sea,Import,VNSGN,INNSA,295610.0,254510.0,INR,2026-03-12,,Delivered,41100.0,13.903453875038057,True,False,False,False,True,285.0
+JOB-0338,2026-11-10,Bhubaneswar,East,Salesperson 008,Customer 009,Sea,Export,INMAA,USNYC,559020.0,451730.0,INR,2026-10-20,2026-12-13,Delivered,107290.0,19.19251547350721,True,False,False,False,False,
+JOB-0339,2026-12-09,Mumbai,West,Salesperson 025,Customer 023,Sea,Export,INMAA,AEJEA,439390.0,338310.0,INR,2026-09-28,2026-10-23,In transit,101080.0,23.004620041421063,True,False,False,False,False,
+JOB-0340,2026-01-10,Pune,West,Salesperson 001,Customer 006,Sea,Import,SGSIN,INCCU,154260.0,132630.0,INR,2026-10-17,,In transit,21630.0,14.021781408012446,False,False,False,False,True,66.0
+JOB-0341,2026-10-09,Ahmedabad,West,Salesperson 012,Customer 034,Air,Export,AMD,SIN,20360.0,17140.0,INR,2026-09-19,2026-08-12,Delivered,3220.0,15.815324165029471,True,True,False,False,False,
+JOB-0342,2026-10-07,Pune,West,Salesperson 019,Customer 052,Sea,Import,DEHAM,INCCU,403140.0,343360.0,INR,2026-10-16,,Delivered,59780.0,14.828595525127747,False,False,False,False,True,67.0
+JOB-0343,2026-09-26,Ahmedabad,West,Salesperson 007,Customer 057,Air,Export,DEL,SIN,140150.0,115950.0,INR,2026-06-10,,In transit,24200.0,17.267213699607563,True,False,False,False,True,195.0
+JOB-0344,2026-09-13,Delhi,North,Salesperson 023,Customer 071,Sea,Import,NLRTM,INVTZ,203680.0,168350.0,INR,2026-09-30,,Delivered,35330.0,17.345836606441477,False,False,False,False,True,83.0
+JOB-0345,2026-09-21,Guwahati,East,Salesperson 024,Customer 046,Sea,Export,INMUN,SGSIN,580240.0,442550.0,INR,2026-03-10,2026-05-12,Delivered,137690.0,23.729835929960018,True,False,False,False,False,
+JOB-0346,2026-10-16,Kochi,South,Salesperson 020,Customer 053,Sea,Import,USNYC,INNSA,334320.0,302150.0,INR,2026-04-11,,Delivered,32170.0,9.622517348648001,True,False,False,False,True,255.0
+JOB-0347,2026-10-30,Pune,West,Salesperson 001,Customer 048,Sea,Import,DEHAM,INMUN,329490.0,280040.0,INR,2026-09-11,2026-03-12,Delivered,49450.0,15.008042732708123,True,True,False,False,False,
+JOB-0348,2026-11-18,Mumbai,West,Salesperson 029,Customer 078,Sea,Import,USNYC,INVTZ,599430.0,495700.0,INR,2026-08-12,,Delivered,103730.0,17.304772867557514,True,False,False,False,True,132.0
+JOB-0349,2026-09-23,Bhubaneswar,East,Salesperson 022,Customer 055,Air,Import,HKG,MAA,61610.0,54420.0,INR,2026-10-10,,In transit,7190.0,11.670183411783801,False,False,False,False,True,73.0
+JOB-0350,2026-09-18,Bengaluru,South,Salesperson 010,Customer 011,Air,Export,CCU,NRT,291320.0,258260.0,INR,2026-05-10,,Delivered,33060.0,11.348345462034876,True,False,False,False,True,226.0
+JOB-0351,2026-10-30,Ahmedabad,West,Salesperson 012,Customer 032,Air,Export,CCU,NRT,139140.0,124320.0,INR,2026-09-11,,Delivered,14820.0,10.651142733937041,True,False,False,False,True,102.0
+JOB-0352,2026-09-13,Ahmedabad,West,Salesperson 007,Customer 057,Air,Export,DEL,FRA,109060.0,96590.0,INR,,,Delivered,12470.0,11.434072987346415,False,False,False,True,False,
+JOB-0353,2026-07-09,Bengaluru,South,Salesperson 009,Customer 054,Air,Import,JFK,CCU,4049.12,3569.03,AED,2026-12-09,2026-11-12,Delivered,480.0899999999997,11.856650333899704,False,True,False,False,False,
+JOB-0354,2026-10-09,Ahmedabad,West,Salesperson 007,Customer 064,Sea,Export,INMAA,VNSGN,242230.0,227280.0,INR,2026-09-28,2026-07-11,In transit,14950.0,6.171820170911943,True,True,False,False,False,
+JOB-0355,2026-10-22,Delhi,North,Salesperson 015,Customer 063,Sea,Import,NLRTM,INMUN,361230.0,275490.0,INR,2026-10-25,2026-07-12,Delivered,85740.0,23.735570135370818,False,True,False,False,False,
+JOB-0356,2026-11-15,Kolkata,East,Salesperson 005,Customer 043,Air,Export,AMD,DXB,257990.0,207940.0,INR,2026-03-12,,Delivered,50050.0,19.399976743284622,True,False,False,False,True,285.0
+JOB-0357,2026-11-09,Delhi,North,Salesperson 023,Customer 058,Air,Import,SIN,AMD,186830.0,138270.0,INR,2026-09-27,,Delivered,48560.0,25.99154311406091,True,False,False,False,True,86.0
+JOB-0358,2026-07-09,Kochi,South,Salesperson 020,Customer 061,Air,Export,DEL,FRA,288330.0,270820.0,INR,2026-09-26,,Delivered,17510.0,6.072902576908404,False,False,False,False,True,87.0
+JOB-0359,2026-09-19,Jaipur,North,Salesperson 013,Customer 013,Sea,Export,INMUN,DEHAM,591990.0,502870.0,INR,2026-09-30,,Delivered,89120.0,15.054308349803206,False,False,False,False,True,83.0
+JOB-0360,2026-03-10,Kochi,South,Salesperson 020,Customer 064,Air,Import,FRA,AMD,19590.0,17970.0,INR,2026-10-23,2026-07-12,In transit,1620.0,8.269525267993874,False,True,False,False,False,
+JOB-0361,2026-09-23,Kochi,South,Salesperson 020,Customer 074,Sea,Export,INCCU,NLRTM,125520.0,117460.0,INR,2026-09-26,2026-01-11,Delivered,8060.0,6.421287444231995,False,True,False,False,False,
+JOB-0362,2026-12-10,Kolkata,East,Salesperson 021,Customer 063,Air,Import,HKG,BLR,143500.0,111580.0,INR,2026-10-21,,Delivered,31920.0,22.243902439024392,True,False,False,False,True,62.0
+JOB-0363,2026-12-09,Jaipur,North,Salesperson 013,Customer 038,Air,Import,SIN,AMD,47540.0,39670.0,INR,2026-01-10,,Delivered,7870.0,16.554480437526294,True,False,False,False,True,346.0
+JOB-0364,2026-10-17,Kochi,South,Salesperson 020,Customer 024,Sea,Export,INNSA,DEHAM,190500.0,150990.0,INR,2026-10-20,,Delivered,39510.0,20.74015748031496,False,False,False,False,True,63.0
+JOB-0365,2026-03-10,Jaipur,North,Salesperson 013,Customer 014,Sea,Export,INMAA,DEHAM,169100.0,150750.0,INR,2026-10-23,,Delivered,18350.0,10.851567120047308,False,False,False,False,True,60.0
+JOB-0366,2026-12-11,Pune,West,Salesperson 019,Customer 011,Sea,Export,INMAA,GBFXT,58140.0,44900.0,INR,2026-11-26,,Delivered,13240.0,22.772617819057448,True,False,False,False,False,26.0
+JOB-0367,2026-09-29,Bhubaneswar,East,Salesperson 022,Customer 039,Sea,Import,GBFXT,INMUN,409250.0,315020.0,INR,2026-09-10,,Delivered,94230.0,23.025045815516187,True,False,False,False,True,103.0
+JOB-0368,2026-09-06,Guwahati,East,Salesperson 024,Customer 043,Sea,Import,CNSHA,INCCU,556370.0,435790.0,INR,2026-09-18,2026-02-11,Delivered,120580.0,21.672627927458347,False,True,False,False,False,
+JOB-0369,2026-07-10,Ludhiana,North,Salesperson 018,Customer 076,Sea,Import,GBFXT,INCCU,220770.0,261850.0,INR,2026-10-14,2026-11-24,Delivered,-41080.0,-18.60760067038094,False,False,True,False,False,
+JOB-0370,2026-10-14,Kochi,South,Salesperson 016,Customer 033,Sea,Import,VNSGN,INCOK,509320.0,439630.0,INR,2026-10-30,2026-04-12,In transit,69690.0,13.682949815440196,False,True,False,False,False,
+JOB-0371,2026-09-16,Jaipur,North,Salesperson 006,Customer 070,Air,Import,DXB,MAA,206450.0,182890.0,INR,2026-09-29,,Delivered,23560.0,11.411964155969969,False,False,False,False,True,84.0
+JOB-0372,2026-03-11,Jaipur,North,Salesperson 006,Customer 037,Air,Import,PVG,DEL,157120.0,148940.0,INR,2026-09-11,,Delivered,8180.0,5.206211812627291,False,False,False,False,True,102.0
+JOB-0373,2026-05-10,Ahmedabad,West,Salesperson 012,Customer 069,Sea,Import,SGSIN,INVTZ,288140.0,238880.0,INR,2026-10-21,,Delivered,49260.0,17.095856181023112,False,False,False,False,True,62.0
+JOB-0374,2026-11-21,Bhubaneswar,East,Salesperson 022,Customer 067,Sea,Export,INCOK,CNSHA,98910.0,89190.0,INR,2026-02-12,,In transit,9720.0,9.827115559599637,True,False,False,False,True,313.0
+JOB-0375,2026-09-28,Bengaluru,South,Salesperson 009,Customer 041,Sea,Import,DEHAM,INCCU,326220.0,262630.0,INR,2026-06-10,,Delivered,63590.0,19.492980197412788,True,False,False,False,True,195.0
+JOB-0376,2026-10-27,Chennai,South,Salesperson 014,Customer 058,Sea,Import,GBFXT,INNSA,307400.0,230320.0,INR,2026-06-11,,Delivered,77080.0,25.074821080026027,True,False,False,False,True,194.0
+JOB-0377,2026-04-11,Kochi,South,Salesperson 020,Customer 053,Air,Import,NRT,CCU,121530.0,113730.0,INR,2026-08-11,,Delivered,7800.0,6.418168353492964,False,False,False,False,True,133.0
+JOB-0378,2026-11-26,Ludhiana,North,Salesperson 018,Customer 041,Air,Import,FRA,MAA,2107.95,1696.63,USD,2026-04-12,,Delivered,411.3199999999997,19.512796793092804,True,False,False,False,True,254.0
+JOB-0379,2026-11-27,Guwahati,East,Salesperson 024,Customer 015,Sea,Import,NLRTM,INCCU,431540.0,401870.0,INR,2026-05-12,,Delivered,29670.0,6.875376558372341,True,False,False,False,True,224.0
+JOB-0380,2026-09-25,Ahmedabad,West,Salesperson 012,Customer 041,Air,Import,JFK,MAA,291950.0,251410.0,INR,2026-09-10,2026-02-12,Delivered,40540.0,13.885939373180339,True,True,False,False,False,
+JOB-0381,2026-09-26,Bhubaneswar,East,Salesperson 008,Customer 061,Sea,Import,USNYC,INNSA,509970.0,443920.0,INR,2026-10-14,,Delivered,66050.0,12.95174225934859,False,False,False,False,True,69.0
+JOB-0382,2026-10-24,Bengaluru,South,Salesperson 009,Customer 050,Air,Import,NRT,DEL,10798.67,8645.58,AED,2026-09-11,,In transit,2153.09,19.938473904656778,True,False,False,False,True,102.0
+JOB-0383,2026-10-24,Bhubaneswar,East,Salesperson 022,Customer 022,Air,Export,CCU,HKG,294160.0,274260.0,INR,2026-04-11,,In transit,19900.0,6.765025836279576,True,False,False,False,True,255.0
+JOB-0384,2026-09-09,Chennai,South,Salesperson 014,Customer 066,Sea,Import,CNSHA,INCCU,592240.0,496970.0,INR,2026-09-17,,Delivered,95270.0,16.08638389841956,False,False,False,False,True,96.0
+JOB-0385,2026-09-09,Pune,West,Salesperson 019,Customer 006,Sea,Export,INVTZ,VNSGN,102080.0,94940.0,INR,2026-12-09,2026-09-12,Delivered,7140.0,6.994514106583072,False,True,False,False,False,
+JOB-0386,2026-10-14,Delhi,North,Salesperson 015,Customer 051,Sea,Export,INNSA,CNSHA,499490.0,440950.0,INR,2026-10-20,,Delivered,58540.0,11.71995435344051,False,False,False,False,True,63.0
+JOB-0387,2026-11-26,Bengaluru,South,Salesperson 010,Customer 050,Air,Export,DEL,PVG,155120.0,118210.0,INR,2026-01-12,,Delivered,36910.0,23.794481691593607,True,False,False,False,True,344.0
+JOB-0388,2026-09-26,Pune,West,Salesperson 019,Customer 032,Sea,Export,INCOK,DEHAM,124940.0,97820.0,INR,2026-10-13,2026-09-12,Delivered,27120.0,21.706419081158955,False,True,False,False,False,
+JOB-0389,2026-11-13,Jaipur,North,Salesperson 013,Customer 005,Air,Export,BOM,FRA,79460.0,65960.0,INR,2026-03-12,,Delivered,13500.0,16.989680342310596,True,False,False,False,True,285.0
+JOB-0390,2026-07-10,Jaipur,North,Salesperson 013,Customer 064,Air,Import,FRA,MAA,205070.0,186850.0,INR,2026-10-14,,Delivered,18220.0,8.884771053786512,False,False,False,False,True,69.0
+JOB-0391,2026-09-15,Kochi,South,Salesperson 016,Customer 036,Sea,Import,GBFXT,INVTZ,272090.0,209810.0,INR,2026-09-21,,Delivered,62280.0,22.889485096842957,False,False,False,False,True,92.0
+JOB-0392,2026-09-28,Bengaluru,South,Salesperson 010,Customer 025,Sea,Export,INCCU,VNSGN,4622.65,3512.89,USD,2026-01-10,,Delivered,1109.7599999999998,24.00700896671822,True,False,False,False,True,346.0
+JOB-0393,2026-11-26,Pune,West,Salesperson 019,Customer 055,Air,Export,BLR,PVG,100170.0,91380.0,INR,2026-11-12,,Delivered,8790.0,8.775082359988021,True,False,False,False,False,40.0
+JOB-0394,2026-06-11,Bengaluru,South,Salesperson 009,Customer 020,Sea,Import,USNYC,INNSA,506490.0,410290.0,INR,2026-10-11,,Delivered,96200.0,18.993464826551364,False,False,False,False,True,72.0
+JOB-0395,2026-05-11,Chennai,South,Salesperson 002,Customer 045,Sea,Import,DEHAM,INNSA,354910.0,311420.0,INR,2026-11-18,2026-09-12,Delivered,43490.0,12.253810825279649,False,True,False,False,False,
+JOB-0396,2026-11-09,Bengaluru,South,Salesperson 010,Customer 035,Air,Import,FRA,BOM,141210.0,116760.0,INR,2026-09-17,,In transit,24450.0,17.314637773528787,True,False,False,False,True,96.0
+JOB-0397,2026-10-17,Kochi,South,Salesperson 016,Customer 036,Air,Export,DEL,FRA,291290.0,227900.0,INR,2026-10-22,,Delivered,63390.0,21.761818119399912,False,False,False,False,True,61.0
+JOB-0398,2026-09-22,Delhi,North,Salesperson 023,Customer 052,Sea,Export,INCCU,SGSIN,165400.0,140930.0,INR,2026-09-29,,Delivered,24470.0,14.794437726723094,False,False,False,False,True,84.0
+JOB-0399,2026-10-28,Delhi,North,Salesperson 015,Customer 029,Air,Export,BLR,NRT,141510.0,116260.0,INR,2026-10-11,2026-12-12,Delivered,25250.0,17.843261960285492,True,False,False,False,False,
+JOB-0400,2026-09-14,Bengaluru,South,Salesperson 009,Customer 059,Sea,Import,CNSHA,INVTZ,475920.0,374050.0,INR,2026-03-10,,In transit,101870.0,21.404857959320893,True,False,False,False,True,287.0
+JOB-0401,2026-10-19,Kochi,South,Salesperson 016,Customer 006,Air,Export,DEL,JFK,219680.0,171220.0,INR,2026-03-11,2026-07-12,Delivered,48460.0,22.05935906773489,True,False,False,False,False,
+JOB-0402,2026-10-14,Guwahati,East,Salesperson 003,Customer 007,Sea,Import,NLRTM,INNSA,488120.0,399450.0,INR,2026-01-11,,Delivered,88670.0,18.165615012701792,True,False,False,False,True,345.0
+JOB-0403,2026-09-09,Kochi,South,Salesperson 016,Customer 003,Sea,Export,INMUN,NLRTM,532390.0,435280.0,INR,2026-09-29,,Delivered,97110.0,18.240387685719114,False,False,False,False,True,84.0
+JOB-0404,2026-12-11,Bhubaneswar,East,Salesperson 022,Customer 020,Sea,Export,INCCU,USNYC,345550.0,282920.0,INR,2026-11-23,,Delivered,62630.0,18.124728693387354,True,False,False,False,False,29.0
+JOB-0405,2026-11-16,Bhubaneswar,East,Salesperson 022,Customer 072,Sea,Import,VNSGN,INCCU,572210.0,497660.0,INR,2026-02-12,,In transit,74550.0,13.028433617028714,True,False,False,False,True,313.0
+JOB-0406,2026-09-28,Chennai,South,Salesperson 002,Customer 007,Sea,Export,INMAA,VNSGN,5220.24,4385.06,USD,2026-02-10,,Delivered,835.1799999999994,15.998881277489147,True,False,False,False,True,315.0
+JOB-0407,2026-11-28,Ludhiana,North,Salesperson 018,Customer 053,Air,Import,LHR,BOM,2121.81,1751.33,USD,2026-07-12,,Delivered,370.48,17.460564329511126,True,False,False,False,True,163.0
+JOB-0408,2026-10-16,Kolkata,East,Salesperson 005,Customer 009,Sea,Export,INCCU,USNYC,433920.0,348010.0,INR,2026-03-11,,Delivered,85910.0,19.798580383480825,True,False,False,False,True,286.0
+JOB-0409,2026-09-27,Delhi,North,Salesperson 023,Customer 005,Air,Export,AMD,LHR,242440.0,209020.0,INR,2026-09-10,2026-11-19,Delivered,33420.0,13.784853984491008,True,False,False,False,False,
+JOB-0410,2026-12-10,Pune,West,Salesperson 019,Customer 008,Air,Import,DXB,BLR,2881.45,2356.87,USD,2026-10-24,,Delivered,524.5799999999999,18.205417411372746,True,False,False,False,False,59.0
+JOB-0411,2026-09-17,Chennai,South,Salesperson 002,Customer 031,Air,Import,FRA,CCU,213860.0,184700.0,INR,2026-02-10,2026-10-20,Delivered,29160.0,13.635088375572805,True,False,False,False,False,
+JOB-0412,2026-10-21,Ahmedabad,West,Salesperson 007,Customer 022,Sea,Import,AEJEA,INMUN,220620.0,189760.0,INR,2026-04-11,,Delivered,30860.0,13.987852415918775,True,False,False,False,True,255.0
+JOB-0413,2026-10-30,Ahmedabad,West,Salesperson 012,Customer 032,Sea,Import,CNSHA,INCOK,60720.0,49510.0,INR,2026-11-19,2026-11-12,Delivered,11210.0,18.46179183135705,False,True,False,False,False,
+JOB-0414,2026-01-11,Mumbai,West,Salesperson 011,Customer 056,Sea,Export,INCOK,AEJEA,1188.07,1088.67,USD,2026-12-11,2026-01-12,Delivered,99.39999999999986,8.366510390801878,False,True,False,False,False,
+JOB-0415,2026-11-30,Chennai,South,Salesperson 014,Customer 049,Sea,Export,INVTZ,CNSHA,117330.0,91930.0,INR,,,Delivered,25400.0,21.648342282451203,False,False,False,True,False,
+JOB-0416,2026-04-09,Chennai,South,Salesperson 002,Customer 057,Air,Export,CCU,LHR,141130.0,127260.0,INR,2026-09-23,,In transit,13870.0,9.827818323531496,False,False,False,False,True,90.0
+JOB-0417,2026-10-27,Kochi,South,Salesperson 020,Customer 024,Air,Export,CCU,PVG,170710.0,161810.0,INR,2026-06-11,2026-11-25,Delivered,8900.0,5.21352000468631,True,False,False,False,False,
+JOB-0418,2026-11-10,Kolkata,East,Salesperson 021,Customer 055,Air,Import,HKG,DEL,148550.0,137010.0,INR,2026-10-29,,Delivered,11540.0,7.768428138673847,True,False,False,False,False,54.0
+JOB-0419,2026-11-27,Pune,West,Salesperson 001,Customer 036,Sea,Export,INMUN,SGSIN,277030.0,207330.0,INR,,,Delivered,69700.0,25.15972999314154,False,False,False,True,False,
+JOB-0420,2026-11-25,Ahmedabad,West,Salesperson 012,Customer 015,Sea,Import,GBFXT,INMUN,490300.0,381270.0,INR,2026-02-12,,Delivered,109030.0,22.237405669997962,True,False,False,False,True,313.0
+JOB-0421,2026-11-22,Jaipur,North,Salesperson 013,Customer 029,Air,Import,HKG,CCU,246620.0,221370.0,INR,2026-05-12,,Delivered,25250.0,10.238423485524288,True,False,False,False,True,224.0
+JOB-0422,2026-09-16,Delhi,North,Salesperson 023,Customer 057,Sea,Export,INCCU,VNSGN,457180.0,401240.0,INR,2026-09-29,2026-06-11,Delivered,55940.0,12.235880834682183,False,True,False,False,False,
+JOB-0423,2026-09-20,Ludhiana,North,Salesperson 017,Customer 051,Sea,Import,VNSGN,INCOK,70520.0,52240.0,INR,2026-08-10,2026-10-26,Delivered,18280.0,25.921724333522405,True,False,False,False,False,
+JOB-0424,2026-11-10,Bhubaneswar,East,Salesperson 022,Customer 007,Sea,Import,AEJEA,INMAA,555610.0,511560.0,INR,2026-10-20,,In transit,44050.0,7.928223034142653,True,False,False,False,True,63.0
+JOB-0425,2026-04-09,Bengaluru,South,Salesperson 009,Customer 039,Air,Export,DEL,FRA,2736.99,2093.49,USD,2026-11-09,2026-04-11,Delivered,643.5,23.511229489329523,False,True,False,False,False,
+JOB-0426,2026-08-10,Bhubaneswar,East,Salesperson 022,Customer 048,Sea,Export,INMAA,DEHAM,457380.0,367990.0,INR,2026-10-13,,Delivered,89390.0,19.543924089378635,False,False,False,False,True,70.0
+JOB-0427,2026-11-25,Bengaluru,South,Salesperson 009,Customer 055,Air,Export,AMD,SIN,259020.0,233190.0,INR,2026-09-12,,Delivered,25830.0,9.972202918693537,True,False,False,False,True,101.0
+JOB-0428,2026-12-11,Kochi,South,Salesperson 020,Customer 070,Sea,Import,GBFXT,INMAA,2784.7,2341.93,USD,2026-11-24,,Delivered,442.77,15.900096958379716,True,False,False,False,False,28.0
+JOB-0429,2026-10-29,Ahmedabad,West,Salesperson 007,Customer 041,Air,Import,HKG,BOM,250770.0,211590.0,INR,2026-07-11,,Delivered,39180.0,15.62387845436057,True,False,False,False,True,164.0
+JOB-0430,2026-12-10,Chennai,South,Salesperson 002,Customer 077,Sea,Import,SGSIN,INVTZ,484030.0,375760.0,INR,2026-10-18,2026-10-12,In transit,108270.0,22.368448236679544,True,True,False,False,False,
+JOB-0431,2026-10-27,Mumbai,West,Salesperson 004,Customer 031,Sea,Import,USNYC,INNSA,371920.0,300680.0,INR,2026-09-11,2026-08-12,Delivered,71240.0,19.154656915465694,True,True,False,False,False,
+JOB-0432,2026-04-10,Kolkata,East,Salesperson 021,Customer 024,Air,Export,CCU,HKG,193980.0,162940.0,INR,2026-10-10,,Delivered,31040.0,16.00164965460357,False,False,False,False,True,73.0
+JOB-0433,2026-10-13,Pune,West,Salesperson 019,Customer 071,Air,Export,BLR,HKG,219460.0,202810.0,INR,2026-10-21,,In transit,16650.0,7.586803973389228,False,False,False,False,True,62.0
+JOB-0434,2026-09-15,Pune,West,Salesperson 001,Customer 050,Sea,Import,VNSGN,INMAA,94430.0,87470.0,INR,2026-02-10,,Delivered,6960.0,7.370539023615376,True,False,False,False,True,315.0
+JOB-0435,2026-11-16,Pune,West,Salesperson 019,Customer 007,Sea,Export,INCOK,DEHAM,408480.0,330530.0,INR,2026-03-12,,Delivered,77950.0,19.082941637289462,True,False,False,False,True,285.0
+JOB-0436,2026-09-19,Bhubaneswar,East,Salesperson 022,Customer 040,Air,Import,DXB,CCU,235950.0,179560.0,INR,2026-02-10,2026-11-30,In transit,56390.0,23.899131171858446,True,False,False,False,False,
+JOB-0437,2026-10-19,Ludhiana,North,Salesperson 018,Customer 061,Sea,Export,INCCU,AEJEA,478150.0,437560.0,INR,2026-07-11,,Delivered,40590.0,8.48896789710342,True,False,False,False,True,164.0
+JOB-0438,2026-11-22,Guwahati,East,Salesperson 024,Customer 077,Sea,Export,INNSA,AEJEA,362130.0,302510.0,INR,2026-08-12,,In transit,59620.0,16.463700880899125,True,False,False,False,True,132.0
+JOB-0439,2026-11-21,Chennai,South,Salesperson 014,Customer 017,Sea,Export,INMUN,CNSHA,391280.0,309750.0,INR,2026-01-12,,Delivered,81530.0,20.836740952770395,True,False,False,False,True,344.0
+JOB-0440,2026-11-17,Pune,West,Salesperson 001,Customer 032,Sea,Export,INMAA,VNSGN,441890.0,342460.0,INR,2026-04-12,,Delivered,99430.0,22.50107492814954,True,False,False,False,True,254.0
+JOB-0441,2026-12-10,Ahmedabad,West,Salesperson 007,Customer 051,Air,Export,BLR,PVG,261250.0,225340.0,INR,2026-10-29,,Delivered,35910.0,13.745454545454546,True,False,False,False,False,54.0
+JOB-0442,2026-01-10,Kolkata,East,Salesperson 021,Customer 030,Air,Export,AMD,DXB,185710.0,148640.0,INR,2026-10-17,,In transit,37070.0,19.961229874535565,False,False,False,False,True,66.0
+JOB-0443,2026-09-28,Kochi,South,Salesperson 016,Customer 055,Sea,Import,NLRTM,INCOK,391720.0,302330.0,INR,2026-10-15,,Delivered,89390.0,22.81987133666905,False,False,False,False,True,68.0
+JOB-0444,2026-11-28,Chennai,South,Salesperson 002,Customer 064,Sea,Export,INMAA,GBFXT,516380.0,468860.0,INR,2026-06-12,,Delivered,47520.0,9.202525272086447,True,False,False,False,True,193.0
+JOB-0445,2026-11-30,Bengaluru,South,Salesperson 010,Customer 027,Sea,Import,VNSGN,INMAA,122810.0,108470.0,INR,2026-11-12,,Delivered,14340.0,11.676573568927612,True,False,False,False,False,40.0
+JOB-0446,2026-03-09,Kochi,South,Salesperson 020,Customer 043,Sea,Export,INMUN,USNYC,492330.0,384520.0,INR,2026-08-09,,In transit,107810.0,21.89791400077184,False,False,False,False,True,135.0
+JOB-0447,2026-11-22,Delhi,North,Salesperson 023,Customer 046,Air,Import,DXB,BOM,179500.0,162200.0,INR,2026-06-12,,In transit,17300.0,9.637883008356546,True,False,False,False,True,193.0
+JOB-0448,2026-11-13,Delhi,North,Salesperson 023,Customer 023,Sea,Import,SGSIN,INMUN,454660.0,429890.0,INR,2026-01-12,,Delivered,24770.0,5.448027097171513,True,False,False,False,True,344.0
+JOB-0449,2026-09-10,Delhi,North,Salesperson 015,Customer 071,Sea,Export,INMAA,GBFXT,253640.0,191110.0,INR,2026-10-19,2026-06-11,In transit,62530.0,24.65305156915313,False,True,False,False,False,
+JOB-0450,2026-11-30,Ludhiana,North,Salesperson 017,Customer 070,Sea,Import,DEHAM,INMAA,226890.0,192570.0,INR,,,Delivered,34320.0,15.126272643131033,False,False,False,True,False,
+JOB-0451,2026-09-28,Bhubaneswar,East,Salesperson 022,Customer 002,Sea,Export,INMUN,CNSHA,209090.0,158800.0,INR,2026-06-10,2026-11-26,Delivered,50290.0,24.051843703668276,True,False,False,False,False,
+JOB-0452,2026-11-22,Jaipur,North,Salesperson 006,Customer 029,Sea,Export,INCCU,USNYC,145390.0,135790.0,INR,2026-04-12,,Delivered,9600.0,6.602930050209781,True,False,False,False,True,254.0
+JOB-0453,2026-04-10,Kolkata,East,Salesperson 005,Customer 048,Sea,Import,AEJEA,INMAA,355650.0,272640.0,INR,2026-10-19,,Delivered,83010.0,23.34036271615352,False,False,False,False,True,64.0
+JOB-0454,2026-01-10,Jaipur,North,Salesperson 013,Customer 048,Sea,Import,AEJEA,INMUN,482610.0,359800.0,INR,2026-10-15,,Delivered,122810.0,25.44704834131079,False,False,False,False,True,68.0
+JOB-0455,2026-09-18,Jaipur,North,Salesperson 006,Customer 022,Air,Export,MAA,DXB,181280.0,138710.0,INR,2026-09-25,,Delivered,42570.0,23.483009708737864,False,False,False,False,True,88.0
+JOB-0456,2026-10-09,Bhubaneswar,East,Salesperson 022,Customer 010,Air,Export,BLR,DXB,229160.0,185010.0,INR,2026-09-21,2026-03-11,Delivered,44150.0,19.266015011345786,True,True,False,False,False,
+JOB-0457,2026-11-23,Jaipur,North,Salesperson 013,Customer 032,Sea,Export,INNSA,GBFXT,208390.0,197960.0,INR,2026-08-12,,Delivered,10430.0,5.005038629492778,True,False,False,False,True,132.0
+JOB-0458,2026-11-22,Ludhiana,North,Salesperson 018,Customer 021,Air,Export,AMD,SIN,38940.0,31650.0,INR,2026-11-12,,Delivered,7290.0,18.7211093990755,True,False,False,False,False,40.0
+JOB-0459,2026-10-31,Kolkata,East,Salesperson 021,Customer 036,Sea,Import,GBFXT,INMAA,105490.0,91860.0,INR,2026-11-17,2026-04-12,Delivered,13630.0,12.920655986349416,False,True,False,False,False,
+JOB-0460,2026-11-16,Bhubaneswar,East,Salesperson 008,Customer 043,Air,Export,DEL,NRT,108610.0,101220.0,INR,2026-11-19,2026-04-12,Delivered,7390.0,6.80416167940337,False,True,False,False,False,
+JOB-0461,2026-11-20,Chennai,South,Salesperson 002,Customer 038,Air,Export,MAA,PVG,247540.0,226010.0,INR,2026-01-12,,Delivered,21530.0,8.697584228811506,True,False,False,False,True,344.0
+JOB-0462,2026-11-27,Chennai,South,Salesperson 014,Customer 051,Sea,Export,INMUN,SGSIN,546050.0,407520.0,INR,2026-03-12,,Delivered,138530.0,25.369471660104388,True,False,False,False,True,285.0
+JOB-0463,2026-09-25,Bengaluru,South,Salesperson 010,Customer 010,Air,Import,DXB,AMD,245060.0,197490.0,INR,2026-01-10,2026-09-11,Delivered,47570.0,19.411572676079327,True,False,False,False,False,
+JOB-0464,2026-10-30,Ludhiana,North,Salesperson 017,Customer 060,Sea,Import,DEHAM,INMUN,283140.0,216100.0,INR,2026-05-11,,Delivered,67040.0,23.67733276824186,True,False,False,False,True,225.0
+JOB-0465,2026-11-14,Ludhiana,North,Salesperson 018,Customer 015,Sea,Export,INMUN,SGSIN,1121.08,908.92,USD,2026-03-12,,Delivered,212.15999999999997,18.92460841331573,True,False,False,False,True,285.0
+JOB-0466,2026-09-17,Pune,West,Salesperson 001,Customer 054,Air,Import,NRT,CCU,92090.0,68950.0,INR,2026-06-10,2026-04-12,Delivered,23140.0,25.127592572483444,True,True,False,False,False,
+JOB-0467,2026-09-26,Pune,West,Salesperson 001,Customer 068,Sea,Import,USNYC,INVTZ,465470.0,416360.0,INR,2026-05-10,,Delivered,49110.0,10.550626248737835,True,False,False,False,True,226.0
+JOB-0468,2026-12-10,Bengaluru,South,Salesperson 009,Customer 023,Sea,Export,INVTZ,CNSHA,282230.0,267830.0,INR,2026-10-31,,Delivered,14400.0,5.102221592318322,True,False,False,False,False,52.0
+JOB-0469,2026-10-29,Mumbai,West,Salesperson 026,Customer 050,Air,Export,AMD,LHR,292750.0,221850.0,INR,2026-05-11,,Delivered,70900.0,24.218616567036722,True,False,False,False,True,225.0
+JOB-0470,2026-09-06,Jaipur,North,Salesperson 013,Customer 071,Air,Export,MAA,DXB,146080.0,129900.0,INR,2026-09-16,,Delivered,16180.0,11.076122672508216,False,False,False,False,True,97.0
+JOB-0471,2026-10-20,Pune,West,Salesperson 019,Customer 038,Air,Export,BOM,DXB,188030.0,170250.0,INR,2026-08-11,,Delivered,17780.0,9.455937882252833,True,False,False,False,True,133.0
+JOB-0472,2026-10-30,Kochi,South,Salesperson 016,Customer 008,Sea,Export,INCOK,SGSIN,410080.0,352410.0,INR,2026-10-11,,Delivered,57670.0,14.063109637143972,True,False,False,False,True,72.0
+JOB-0473,2026-12-11,Bhubaneswar,East,Salesperson 022,Customer 035,Sea,Import,NLRTM,INMUN,63070.0,58110.0,INR,2026-11-23,,Delivered,4960.0,7.8642777865863325,True,False,False,False,False,29.0
+JOB-0474,2026-09-19,Ludhiana,North,Salesperson 018,Customer 075,Air,Import,LHR,BOM,91670.0,71870.0,INR,2026-01-10,2026-06-11,In transit,19800.0,21.59921457401549,True,False,False,False,False,
+JOB-0475,2026-09-18,Guwahati,East,Salesperson 024,Customer 054,Air,Import,LHR,CCU,27640.0,23620.0,INR,2026-09-26,,In transit,4020.0,14.544138929088277,False,False,False,False,True,87.0
+JOB-0476,2026-11-16,Kolkata,East,Salesperson 021,Customer 024,Sea,Import,AEJEA,INMUN,424020.0,384350.0,INR,2026-04-12,,Delivered,39670.0,9.355690769303335,True,False,False,False,True,254.0
+JOB-0477,2026-09-30,Bhubaneswar,East,Salesperson 008,Customer 079,Air,Import,PVG,DEL,296890.0,225390.0,INR,2026-07-10,,In transit,71500.0,24.082993701370878,True,False,False,False,True,165.0
+JOB-0478,2026-09-23,Delhi,North,Salesperson 015,Customer 078,Sea,Import,GBFXT,INMUN,563000.0,420920.0,INR,2026-11-10,2026-02-12,In transit,142080.0,25.236234458259325,False,True,False,False,False,
+JOB-0479,2026-09-13,Bhubaneswar,East,Salesperson 008,Customer 076,Air,Export,MAA,FRA,87770.0,75720.0,INR,2026-09-23,,Delivered,12050.0,13.729064600660818,False,False,False,False,True,90.0
+JOB-0480,2026-09-26,Jaipur,North,Salesperson 006,Customer 046,Sea,Export,INNSA,NLRTM,203290.0,183930.0,INR,2026-06-10,,In transit,19360.0,9.523341039893749,True,False,False,False,True,195.0
+JOB-0481,2026-10-19,Bhubaneswar,East,Salesperson 008,Customer 015,Sea,Import,VNSGN,INMUN,44270.0,36240.0,INR,2026-04-11,2026-09-12,Delivered,8030.0,18.138694375423537,True,False,False,False,False,
+JOB-0482,2026-11-27,Bhubaneswar,East,Salesperson 008,Customer 017,Sea,Export,INCCU,VNSGN,107360.0,88790.0,INR,2026-09-12,,Delivered,18570.0,17.296944858420268,True,False,False,False,True,101.0
+JOB-0483,2026-01-09,Ludhiana,North,Salesperson 017,Customer 005,Sea,Export,INNSA,AEJEA,548110.0,418780.0,INR,2026-09-09,2026-03-12,In transit,129330.0,23.59562861469413,False,True,False,False,False,
+JOB-0484,2026-11-10,Bhubaneswar,East,Salesperson 008,Customer 079,Sea,Import,VNSGN,INCCU,100340.0,80020.0,INR,2026-10-28,,Delivered,20320.0,20.251146103248953,True,False,False,False,False,55.0
+JOB-0485,2026-10-29,Ludhiana,North,Salesperson 018,Customer 070,Sea,Import,DEHAM,INMAA,593900.0,507250.0,INR,2026-05-11,,Delivered,86650.0,14.58999831621485,True,False,False,False,True,225.0
+JOB-0486,2026-12-11,Bhubaneswar,East,Salesperson 008,Customer 028,Sea,Import,CNSHA,INMUN,332180.0,298170.0,INR,2026-11-15,,Delivered,34010.0,10.238424950328136,True,False,False,False,False,37.0
+JOB-0487,2026-11-29,Chennai,South,Salesperson 014,Customer 040,Air,Export,AMD,DXB,261830.0,207480.0,INR,2026-09-12,,In transit,54350.0,20.75774357407478,True,False,False,False,True,101.0
+JOB-0488,2026-10-27,Ahmedabad,West,Salesperson 012,Customer 008,Air,Import,LHR,MAA,287200.0,228710.0,INR,2026-10-11,,In transit,58490.0,20.365598885793872,True,False,False,False,True,72.0
+JOB-0489,2026-09-29,Chennai,South,Salesperson 014,Customer 036,Sea,Import,SGSIN,INCOK,466820.0,348900.0,INR,2026-02-10,,Delivered,117920.0,25.26027162503749,True,False,False,False,True,315.0
+JOB-0490,2026-11-23,Ahmedabad,West,Salesperson 007,Customer 047,Air,Import,NRT,MAA,184640.0,152800.0,INR,2026-03-12,,In transit,31840.0,17.24436741767764,True,False,False,False,True,285.0
+JOB-0491,2026-09-24,Kochi,South,Salesperson 020,Customer 035,Air,Export,CCU,JFK,72270.0,64860.0,INR,2026-03-10,2026-09-12,In transit,7410.0,10.25321710253217,True,False,False,False,False,
+JOB-0492,2026-09-16,Ludhiana,North,Salesperson 018,Customer 040,Sea,Export,INMUN,USNYC,121050.0,93610.0,INR,2026-09-30,,Delivered,27440.0,22.668318876497313,False,False,False,False,True,83.0
+JOB-0493,2026-10-22,Kolkata,East,Salesperson 021,Customer 013,Air,Export,BOM,NRT,153540.0,132680.0,INR,,,Delivered,20860.0,13.586036212062002,False,False,False,True,False,
+JOB-0494,2026-09-17,Ludhiana,North,Salesperson 018,Customer 034,Sea,Export,INCOK,AEJEA,334980.0,259890.0,INR,2026-01-10,,Delivered,75090.0,22.416263657531793,True,False,False,False,True,346.0
+JOB-0495,2026-11-18,Delhi,North,Salesperson 023,Customer 034,Sea,Export,INMUN,SGSIN,201190.0,178960.0,INR,2026-04-12,,In transit,22230.0,11.049256921318158,True,False,False,False,True,254.0
+JOB-0496,2026-11-23,Pune,West,Salesperson 001,Customer 005,Sea,Export,INCCU,GBFXT,201470.0,167320.0,INR,2026-01-12,,Delivered,34150.0,16.95041445376483,True,False,False,False,True,344.0
+JOB-0497,2026-09-18,Kochi,South,Salesperson 016,Customer 011,Sea,Import,DEHAM,INMUN,5519.52,4537.35,USD,2026-07-10,,Delivered,982.1700000000001,17.794482128880773,True,False,False,False,True,165.0
+JOB-0498,2026-11-28,Bengaluru,South,Salesperson 010,Customer 019,Air,Import,LHR,DEL,172550.0,156940.0,INR,2026-02-12,,In transit,15610.0,9.046653144016227,True,False,False,False,True,313.0
+JOB-0499,2026-10-22,Bengaluru,South,Salesperson 010,Customer 003,Air,Import,JFK,MAA,212160.0,170640.0,INR,2026-09-11,,Delivered,41520.0,19.570135746606336,True,False,False,False,True,102.0
+JOB-0500,2026-11-09,Ludhiana,North,Salesperson 017,Customer 065,Sea,Import,SGSIN,INMAA,494950.0,410760.0,INR,2026-09-18,,Delivered,84190.0,17.009798969592886,True,False,False,False,True,95.0
+JOB-0501,2026-11-24,Ahmedabad,West,Salesperson 012,Customer 024,Air,Export,DEL,SIN,261940.0,201090.0,INR,2026-04-12,,Delivered,60850.0,23.230510804000918,True,False,False,False,True,254.0
+JOB-0502,2026-09-14,Ludhiana,North,Salesperson 017,Customer 023,Sea,Export,INMUN,DEHAM,297250.0,235870.0,INR,2026-09-22,,Delivered,61380.0,20.64928511354079,False,False,False,False,True,91.0
+JOB-0503,2026-11-28,Chennai,South,Salesperson 002,Customer 020,Sea,Export,INMUN,VNSGN,555070.0,421020.0,INR,2026-08-12,,In transit,134050.0,24.15010719368728,True,False,False,False,True,132.0
+JOB-0504,2026-09-22,Mumbai,West,Salesperson 004,Customer 029,Sea,Import,AEJEA,INCOK,67070.0,51830.0,INR,2026-06-10,2026-11-25,Delivered,15240.0,22.722528701356794,True,False,False,False,False,
+JOB-0505,2026-10-16,Chennai,South,Salesperson 014,Customer 010,Air,Export,DEL,SIN,181770.0,154540.0,INR,2026-03-11,2026-11-25,In transit,27230.0,14.980469824503492,True,False,False,False,False,
+JOB-0506,2026-11-09,Bhubaneswar,East,Salesperson 022,Customer 008,Sea,Export,INNSA,VNSGN,306580.0,233300.0,INR,2026-09-29,2026-10-15,Delivered,73280.0,23.90240720203536,True,False,False,False,False,
+JOB-0507,2026-11-10,Delhi,North,Salesperson 015,Customer 005,Sea,Import,CNSHA,INCCU,72010.0,62120.0,INR,2026-10-30,,Delivered,9890.0,13.734203582835717,True,False,False,False,False,53.0
+JOB-0508,2026-08-09,Pune,West,Salesperson 001,Customer 008,Sea,Export,INMUN,DEHAM,246760.0,211050.0,INR,2026-09-28,,Delivered,35710.0,14.471551304911657,False,False,False,False,True,85.0
+JOB-0509,2026-11-28,Jaipur,North,Salesperson 006,Customer 014,Sea,Import,USNYC,INVTZ,83690.0,79010.0,INR,2026-01-12,,Delivered,4680.0,5.592065957701039,True,False,False,False,True,344.0
+JOB-0510,2026-10-09,Ahmedabad,West,Salesperson 012,Customer 055,Air,Export,BOM,SIN,158790.0,140960.0,INR,2026-09-13,2026-06-12,In transit,17830.0,11.228666792619183,True,True,False,False,False,
+JOB-0511,2026-11-26,Mumbai,West,Salesperson 004,Customer 071,Air,Import,DXB,CCU,25280.0,19980.0,INR,2026-04-12,,Delivered,5300.0,20.96518987341772,True,False,False,False,True,254.0
+JOB-0512,2026-12-11,Jaipur,North,Salesperson 006,Customer 012,Sea,Import,GBFXT,INCCU,421810.0,328090.0,INR,2026-11-27,,Delivered,93720.0,22.218534411227804,True,False,False,False,False,25.0
+JOB-0513,2026-08-09,Guwahati,East,Salesperson 003,Customer 049,Sea,Import,DEHAM,INMUN,156330.0,123690.0,INR,2026-09-26,,In transit,32640.0,20.87890999808098,False,False,False,False,True,87.0
+JOB-0514,2026-09-27,Chennai,South,Salesperson 014,Customer 063,Air,Export,BLR,PVG,2183.19,1618.14,AED,2026-06-10,2026-10-11,Delivered,565.05,25.881851785689747,True,False,False,False,False,
+JOB-0515,2026-09-21,Bengaluru,South,Salesperson 010,Customer 074,Air,Export,MAA,PVG,116960.0,107570.0,INR,2026-05-10,,Delivered,9390.0,8.028385772913817,True,False,False,False,True,226.0
+JOB-0516,2026-03-10,Pune,West,Salesperson 001,Customer 043,Sea,Import,GBFXT,INNSA,507540.0,388820.0,INR,2026-10-22,2026-09-12,Delivered,118720.0,23.39125980218308,False,True,False,False,False,
+JOB-0517,2026-04-10,Kolkata,East,Salesperson 021,Customer 008,Sea,Export,INVTZ,DEHAM,7325.66,5719.47,AED,2026-10-10,,Delivered,1606.1899999999996,21.925532989519027,False,False,False,False,True,73.0
+JOB-0518,2026-06-09,Pune,West,Salesperson 001,Customer 042,Air,Import,NRT,CCU,345.66,262.53,USD,2026-09-20,,Delivered,83.13000000000005,24.049644159000184,False,False,False,False,True,93.0
+JOB-0519,2026-09-21,Bengaluru,South,Salesperson 010,Customer 044,Sea,Export,INCOK,DEHAM,48040.0,43520.0,INR,2026-07-10,,Delivered,4520.0,9.408825978351373,True,False,False,False,True,165.0
+JOB-0520,2026-06-09,Bengaluru,South,Salesperson 010,Customer 075,Sea,Export,INNSA,VNSGN,161700.0,147690.0,INR,2026-09-24,2026-03-12,Delivered,14010.0,8.664192949907235,False,True,False,False,False,
+JOB-0521,2026-10-09,Ludhiana,North,Salesperson 018,Customer 078,Sea,Export,INNSA,SGSIN,448770.0,421140.0,INR,2026-09-14,2026-04-11,Delivered,27630.0,6.156828665017715,True,True,False,False,False,
+JOB-0522,2026-11-30,Kochi,South,Salesperson 020,Customer 041,Sea,Import,VNSGN,INVTZ,157400.0,142840.0,INR,2026-05-12,,In transit,14560.0,9.250317662007623,True,False,False,False,True,224.0
+JOB-0523,2026-09-16,Bengaluru,South,Salesperson 009,Customer 042,Sea,Import,VNSGN,INMUN,236340.0,214290.0,INR,2026-01-10,2026-02-12,Delivered,22050.0,9.32977913175933,True,False,False,False,False,
+JOB-0524,2026-10-29,Chennai,South,Salesperson 002,Customer 052,Air,Import,LHR,MAA,2300.6,2095.54,USD,2026-10-11,,In transit,205.05999999999995,8.91332695818482,True,False,False,False,True,72.0
+JOB-0525,2026-09-23,Guwahati,East,Salesperson 024,Customer 009,Sea,Import,NLRTM,INCOK,562590.0,533920.0,INR,2026-07-10,2026-10-22,Delivered,28670.0,5.096073517126149,True,False,False,False,False,
+JOB-0526,2026-10-20,Pune,West,Salesperson 019,Customer 052,Sea,Import,NLRTM,INMUN,469130.0,368870.0,INR,2026-07-11,,Delivered,100260.0,21.371474857715345,True,False,False,False,True,164.0
+JOB-0527,2026-10-16,Bhubaneswar,East,Salesperson 022,Customer 021,Air,Export,DEL,NRT,242560.0,205080.0,INR,2026-01-11,2026-12-15,Delivered,37480.0,15.45184696569921,True,False,False,False,False,
+JOB-0528,2026-04-10,Bhubaneswar,East,Salesperson 022,Customer 027,Sea,Export,INNSA,SGSIN,140000.0,131900.0,INR,2026-10-10,2026-08-12,Delivered,8100.0,5.785714285714286,False,True,False,False,False,
+JOB-0529,2026-11-14,Pune,West,Salesperson 019,Customer 027,Air,Export,DEL,JFK,115580.0,86760.0,INR,2026-02-12,,Delivered,28820.0,24.93510988060218,True,False,False,False,True,313.0
+JOB-0530,2026-02-11,Jaipur,North,Salesperson 013,Customer 041,Air,Export,AMD,JFK,66530.0,71590.0,INR,2026-07-11,,Delivered,-5060.0,-7.605591462498121,False,False,True,False,True,164.0
+JOB-0531,2026-11-03,Kochi,South,Salesperson 016,Customer 058,Air,Import,FRA,BLR,183450.0,150310.0,INR,2026-11-15,2026-03-12,Delivered,33140.0,18.06486781139275,False,True,False,False,False,
+JOB-0532,2026-10-09,Kolkata,East,Salesperson 021,Customer 044,Sea,Import,SGSIN,INVTZ,2170.0,1853.49,USD,2026-09-24,,Delivered,316.51,14.585714285714285,True,False,False,False,True,89.0
+JOB-0533,2026-09-24,Kolkata,East,Salesperson 005,Customer 079,Sea,Import,SGSIN,INMUN,91350.0,115900.0,INR,2026-04-10,2026-10-29,Delivered,-24550.0,-26.87465790914067,True,False,True,False,False,
+JOB-0534,2026-11-20,Jaipur,North,Salesperson 006,Customer 006,Sea,Import,DEHAM,INNSA,344420.0,256400.0,INR,2026-10-12,,Delivered,88020.0,25.556007200511004,True,False,False,False,True,71.0
+JOB-0535,2026-02-09,Chennai,South,Salesperson 002,Customer 026,Sea,Import,AEJEA,INNSA,162480.0,135790.0,INR,2026-09-20,2026-07-10,Delivered,26690.0,16.426637124569176,False,True,False,False,False,
+JOB-0536,2026-09-27,Guwahati,East,Salesperson 003,Customer 066,Air,Export,MAA,SIN,274930.0,252030.0,INR,2026-09-10,2026-11-19,Delivered,22900.0,8.329392936383808,True,False,False,False,False,
+JOB-0537,2026-07-10,Delhi,North,Salesperson 023,Customer 027,Sea,Export,INCOK,AEJEA,598580.0,527180.0,INR,2026-12-10,2026-11-14,Delivered,71400.0,11.928230144675732,False,True,False,False,False,
+JOB-0538,2026-06-09,Ludhiana,North,Salesperson 018,Customer 026,Sea,Import,USNYC,INCCU,164210.0,149840.0,INR,2026-09-09,2026-03-10,Delivered,14370.0,8.750989586505085,False,True,False,False,False,
+JOB-0539,2026-11-23,Bengaluru,South,Salesperson 009,Customer 060,Sea,Export,INCOK,USNYC,100360.0,80620.0,INR,2026-09-12,,Delivered,19740.0,19.669190912714228,True,False,False,False,True,101.0
+JOB-0540,2026-11-27,Bhubaneswar,East,Salesperson 022,Customer 048,Sea,Export,INMUN,GBFXT,321410.0,298260.0,INR,2026-09-12,,In transit,23150.0,7.202638374661648,True,False,False,False,True,101.0
+JOB-0541,2026-11-04,Kolkata,East,Salesperson 005,Customer 066,Sea,Export,INVTZ,USNYC,190780.0,178300.0,INR,2026-08-11,,Delivered,12480.0,6.5415662019079575,True,False,False,False,True,133.0
+JOB-0542,2026-10-25,Bengaluru,South,Salesperson 010,Customer 010,Sea,Import,SGSIN,INCCU,218010.0,162770.0,INR,2026-06-11,,Delivered,55240.0,25.338287234530526,True,False,False,False,True,194.0
+JOB-0543,2026-12-09,Delhi,North,Salesperson 015,Customer 010,Sea,Export,INCCU,VNSGN,519690.0,433360.0,INR,2026-09-30,2026-10-17,Delivered,86330.0,16.611826281052167,True,False,False,False,False,
+JOB-0544,2026-09-20,Bhubaneswar,East,Salesperson 008,Customer 018,Air,Export,AMD,LHR,140330.0,117660.0,INR,2026-01-10,2026-11-30,Delivered,22670.0,16.154778023230957,True,False,False,False,False,
+JOB-0545,2026-11-25,Bengaluru,South,Salesperson 009,Customer 053,Sea,Export,INVTZ,SGSIN,458850.0,386600.0,INR,2026-03-12,,Delivered,72250.0,15.745886455268607,True,False,False,False,True,285.0
+JOB-0546,2026-11-23,Ahmedabad,West,Salesperson 007,Customer 080,Sea,Import,AEJEA,INCCU,3637.17,3418.14,AED,2026-10-12,,Delivered,219.0300000000002,6.021989623800927,True,False,False,False,True,71.0
+JOB-0547,2026-11-19,Ahmedabad,West,Salesperson 007,Customer 046,Sea,Export,INMUN,DEHAM,389010.0,349970.0,INR,2026-08-12,,Delivered,39040.0,10.035731729261459,True,False,False,False,True,132.0
+JOB-0548,2026-10-24,Bhubaneswar,East,Salesperson 022,Customer 080,Sea,Import,AEJEA,INMUN,497280.0,399420.0,INR,2026-05-11,2026-11-27,Delivered,97860.0,19.679054054054053,True,False,False,False,False,
+JOB-0549,2026-10-20,Mumbai,West,Salesperson 004,Customer 051,Air,Import,HKG,DEL,57000.0,50020.0,INR,2026-04-11,2026-03-12,Delivered,6980.0,12.24561403508772,True,True,False,False,False,
+JOB-0550,2026-11-19,Pune,West,Salesperson 001,Customer 007,Air,Import,HKG,AMD,130010.0,110730.0,INR,2026-04-12,,Delivered,19280.0,14.829628490116145,True,False,False,False,True,254.0
+JOB-0551,2026-10-31,Ludhiana,North,Salesperson 018,Customer 021,Air,Import,SIN,MAA,51460.0,40880.0,INR,2026-08-11,,In transit,10580.0,20.559657986785854,True,False,False,False,True,133.0
+JOB-0552,2026-09-13,Ahmedabad,West,Salesperson 012,Customer 027,Air,Import,JFK,MAA,286540.0,258230.0,INR,2026-09-26,2026-05-12,Delivered,28310.0,9.879946953304948,False,True,False,False,False,
+JOB-0553,2026-12-11,Bengaluru,South,Salesperson 010,Customer 027,Sea,Export,INMAA,GBFXT,446900.0,336330.0,INR,,,Delivered,110570.0,24.74155292011636,False,False,False,True,False,
+JOB-0554,2026-11-27,Mumbai,West,Salesperson 004,Customer 030,Sea,Import,NLRTM,INCOK,48240.0,45390.0,INR,2026-02-12,,Delivered,2850.0,5.907960199004975,True,False,False,False,True,313.0
+JOB-0555,2026-09-18,Kochi,South,Salesperson 016,Customer 029,Air,Import,HKG,MAA,237450.0,201860.0,INR,2026-09-26,2026-05-11,Delivered,35590.0,14.988418614445145,False,True,False,False,False,
+JOB-0556,2026-10-24,Ahmedabad,West,Salesperson 007,Customer 001,Sea,Export,INMAA,DEHAM,378790.0,287410.0,INR,2026-09-11,,Delivered,91380.0,24.124184904564537,True,False,False,False,True,102.0
+JOB-0557,2026-10-09,Pune,West,Salesperson 001,Customer 064,Sea,Export,INNSA,CNSHA,287260.0,235150.0,INR,2026-09-13,,Delivered,52110.0,18.14036064888951,True,False,False,False,True,100.0
+JOB-0558,2026-05-09,Kochi,South,Salesperson 020,Customer 047,Sea,Export,INCCU,GBFXT,457390.0,381480.0,INR,2026-09-15,,Delivered,75910.0,16.596340103631473,False,False,False,False,True,98.0
+JOB-0559,2026-09-13,Ludhiana,North,Salesperson 018,Customer 040,Air,Import,PVG,AMD,75150.0,68110.0,INR,2026-02-10,,Delivered,7040.0,9.367930805056554,True,False,False,False,True,315.0
+JOB-0560,2026-11-18,Ahmedabad,West,Salesperson 007,Customer 022,Air,Import,NRT,CCU,200300.0,156250.0,INR,2026-04-12,,Delivered,44050.0,21.99201198202696,True,False,False,False,True,254.0
+JOB-0561,2026-04-10,Guwahati,East,Salesperson 003,Customer 017,Air,Import,JFK,AMD,239530.0,208690.0,INR,2026-10-13,,Delivered,30840.0,12.875213960672985,False,False,False,False,True,70.0
+JOB-0562,2026-05-11,Pune,West,Salesperson 001,Customer 068,Sea,Import,AEJEA,INMUN,121430.0,109250.0,INR,2026-10-11,,Delivered,12180.0,10.030470229762003,False,False,False,False,True,72.0
+JOB-0563,2026-11-29,Pune,West,Salesperson 019,Customer 006,Sea,Export,INMUN,VNSGN,590650.0,753330.0,INR,,,Booked,-162680.0,-27.542537881994413,False,False,True,False,False,
+JOB-0564,2026-10-28,Bhubaneswar,East,Salesperson 008,Customer 026,Air,Export,BOM,JFK,183780.0,151000.0,INR,2026-06-11,2026-11-29,In transit,32780.0,17.836543693546634,True,False,False,False,False,
+JOB-0565,2026-10-09,Jaipur,North,Salesperson 013,Customer 009,Sea,Import,USNYC,INMAA,160500.0,131300.0,INR,2026-09-23,2026-11-17,Delivered,29200.0,18.193146417445483,True,False,False,False,False,
+JOB-0566,2026-10-13,Bhubaneswar,East,Salesperson 008,Customer 004,Sea,Import,DEHAM,INCOK,385420.0,357250.0,INR,2026-10-19,,Delivered,28170.0,7.308909760780448,False,False,False,False,True,64.0
+JOB-0567,2026-03-10,Kochi,South,Salesperson 020,Customer 005,Sea,Export,INMAA,DEHAM,142230.0,120890.0,INR,2026-10-18,,Delivered,21340.0,15.00386697602475,False,False,False,False,True,65.0
+JOB-0568,2026-09-26,Pune,West,Salesperson 019,Customer 036,Sea,Import,SGSIN,INMAA,446330.0,375950.0,INR,2026-03-10,2026-11-17,Delivered,70380.0,15.768601707256963,True,False,False,False,False,
+JOB-0569,2026-11-23,Pune,North,Salesperson 019,Customer 063,Air,Export,AMD,PVG,169730.0,154160.0,INR,2026-08-12,,Delivered,15570.0,9.17339303599835,True,False,False,False,True,132.0
+JOB-0570,2026-01-11,Chennai,South,Salesperson 014,Customer 055,Sea,Import,NLRTM,INCCU,182960.0,139690.0,INR,2026-04-11,,Delivered,43270.0,23.64997813729777,False,False,False,False,True,255.0
+JOB-0571,2026-12-10,Jaipur,North,Salesperson 013,Customer 036,Air,Import,PVG,DEL,111880.0,83590.0,INR,2026-10-28,2026-05-12,Delivered,28290.0,25.286020736503396,True,True,False,False,False,
+JOB-0572,2026-10-15,Chennai,South,Salesperson 014,Customer 010,Air,Export,BOM,NRT,131380.0,106080.0,INR,2026-10-23,,Delivered,25300.0,19.25711676054194,False,False,False,False,True,60.0
+JOB-0573,2026-11-18,Kolkata,East,Salesperson 021,Customer 010,Air,Import,PVG,MAA,146200.0,117350.0,INR,2026-02-12,,Delivered,28850.0,19.733242134062927,True,False,False,False,True,313.0
+JOB-0574,2026-10-19,Jaipur,North,Salesperson 013,Customer 037,Sea,Import,NLRTM,INVTZ,94520.0,76800.0,INR,2026-02-11,,Delivered,17720.0,18.747355057130765,True,False,False,False,True,314.0
+JOB-0575,2026-12-09,Mumbai,West,Salesperson 030,Customer 059,Sea,Export,INNSA,SGSIN,187150.0,175770.0,INR,2026-09-27,2026-12-11,Delivered,11380.0,6.080683943360941,True,False,False,False,False,
+JOB-0576,2026-09-24,Mumbai,West,Salesperson 011,Customer 074,Sea,Export,INCOK,SGSIN,22636.73,18558.85,AED,2026-09-10,2026-03-11,Delivered,4077.880000000001,18.01443936469623,True,True,False,False,False,
+JOB-0577,2026-12-09,Guwahati,East,Salesperson 003,Customer 079,Air,Import,LHR,MAA,185440.0,154990.0,INR,2026-09-20,2026-11-21,Delivered,30450.0,16.420405522001726,True,False,False,False,False,
+JOB-0578,2026-09-26,Ahmedabad,West,Salesperson 007,Customer 078,Air,Export,MAA,DXB,113250.0,106660.0,INR,2026-10-16,,Delivered,6590.0,5.818984547461368,False,False,False,False,True,67.0
+JOB-0579,2026-09-28,Chennai,South,Salesperson 002,Customer 046,Sea,Export,INMUN,SGSIN,467320.0,397740.0,INR,2026-03-10,2026-08-11,Delivered,69580.0,14.889155182744156,True,False,False,False,False,
+JOB-0580,2026-10-22,Kochi,South,Salesperson 020,Customer 022,Air,Export,MAA,JFK,64870.0,57600.0,INR,2026-10-17,,Delivered,7270.0,11.207029443502389,True,False,False,False,True,66.0
+JOB-0581,2026-11-17,Jaipur,North,Salesperson 006,Customer 035,Air,Import,HKG,BOM,298380.0,282140.0,INR,2026-07-12,,Delivered,16240.0,5.442724043166432,True,False,False,False,True,163.0
+JOB-0582,2026-11-21,Bhubaneswar,East,Salesperson 008,Customer 034,Sea,Import,AEJEA,INCOK,52130.0,40130.0,INR,2026-01-12,,In transit,12000.0,23.019374640322273,True,False,False,False,True,344.0
+JOB-0583,2026-10-19,Kochi,South,Salesperson 016,Customer 054,Air,Export,AMD,NRT,175500.0,158250.0,INR,2026-05-11,,In transit,17250.0,9.82905982905983,True,False,False,False,True,225.0
+JOB-0584,2026-02-09,Jaipur,North,Salesperson 006,Customer 073,Air,Import,DXB,DEL,184310.0,157320.0,INR,2026-09-15,2026-02-12,Delivered,26990.0,14.643806630134012,False,True,False,False,False,
+JOB-0585,2026-11-19,Ahmedabad,West,Salesperson 012,Customer 013,Sea,Export,INCOK,GBFXT,1695.06,1435.66,USD,2026-06-12,,Delivered,259.39999999999986,15.303293098769357,True,False,False,False,True,193.0
+JOB-0586,2026-09-22,Kochi,South,Salesperson 020,Customer 047,Sea,Export,INNSA,CNSHA,407250.0,340720.0,INR,2026-07-09,2026-10-12,Delivered,66530.0,16.336402701043585,True,False,False,False,False,
+JOB-0587,2026-11-10,Ahmedabad,West,Salesperson 012,Customer 047,Air,Export,MAA,HKG,240460.0,190450.0,INR,2026-10-21,2026-11-12,Delivered,50010.0,20.797637860766862,True,False,False,False,False,
+JOB-0588,2026-12-09,Mumbai,West,Salesperson 011,Customer 013,Sea,Import,AEJEA,INVTZ,355000.0,326180.0,INR,2026-09-18,2026-11-18,Delivered,28820.0,8.118309859154929,True,False,False,False,False,
+JOB-0589,2026-09-16,Delhi,North,Salesperson 015,Customer 071,Sea,Export,INMAA,AEJEA,207190.0,188180.0,INR,2026-09-28,,In transit,19010.0,9.175153240986536,False,False,False,False,True,85.0
+JOB-0590,2026-10-27,Guwahati,East,Salesperson 003,Customer 058,Air,Import,DXB,DEL,156940.0,144170.0,INR,,,Delivered,12770.0,8.136867592710589,False,False,False,True,False,
+JOB-0591,2026-10-16,Kolkata,East,Salesperson 021,Customer 002,Air,Import,PVG,DEL,37650.0,34030.0,INR,2026-03-11,,Delivered,3620.0,9.614873837981408,True,False,False,False,True,286.0
+JOB-0592,2026-09-15,Pune,West,Salesperson 001,Customer 079,Air,Import,DXB,BLR,213260.0,169160.0,INR,2026-09-20,2026-09-11,Delivered,44100.0,20.678983400543938,False,True,False,False,False,
+JOB-0593,2026-06-09,Delhi,North,Salesperson 015,Customer 054,Air,Export,BOM,HKG,263140.0,237860.0,INR,2026-09-20,2026-02-11,Delivered,25280.0,9.607053279623013,False,True,False,False,False,
+JOB-0594,2026-10-27,Ahmedabad,West,Salesperson 012,Customer 052,Sea,Import,SGSIN,INCCU,177330.0,152550.0,INR,2026-07-11,,In transit,24780.0,13.973946878700726,True,False,False,False,True,164.0
+JOB-0595,2026-09-17,Bhubaneswar,East,Salesperson 022,Customer 019,Air,Import,LHR,DEL,178780.0,146710.0,INR,2026-05-10,2026-10-12,Delivered,32070.0,17.93824812618861,True,False,False,False,False,
+JOB-0596,2026-10-29,Kochi,South,Salesperson 016,Customer 077,Sea,Import,CNSHA,INNSA,239170.0,183940.0,INR,2026-08-11,,Delivered,55230.0,23.09236108207551,True,False,False,False,True,133.0
+JOB-0597,2026-05-09,Bhubaneswar,East,Salesperson 022,Customer 053,Sea,Import,VNSGN,INNSA,204330.0,242930.0,INR,2026-09-09,2026-02-11,Delivered,-38600.0,-18.891009641266578,False,True,True,False,False,
+JOB-0598,2026-09-29,Pune,West,Salesperson 001,Customer 071,Sea,Import,CNSHA,INMAA,362390.0,342950.0,INR,2026-07-10,,Delivered,19440.0,5.364386434504263,True,False,False,False,True,165.0
+JOB-0599,2026-09-27,Chennai,South,Salesperson 002,Customer 022,Sea,Import,DEHAM,INMAA,120670.0,89940.0,INR,2026-10-13,,Delivered,30730.0,25.46614734399602,False,False,False,False,True,70.0
+JOB-0600,2026-07-11,Delhi,North,Salesperson 023,Customer 016,Air,Export,CCU,FRA,191920.0,1645700.0,INR,2026-11-20,,Delivered,-1453780.0,-757.4927052938724,False,False,True,False,False,32.0
+JOB-0601,2026-09-27,Guwahati,East,Salesperson 024,Customer 059,Sea,Export,INNSA,SGSIN,580780.0,539250.0,INR,2026-05-10,,Delivered,41530.0,7.150728330865388,True,False,False,False,True,226.0
+JOB-0602,2026-09-19,Chennai,South,Salesperson 014,Customer 070,Sea,Import,DEHAM,INNSA,183210.0,165810.0,INR,2026-02-10,,Delivered,17400.0,9.497298182413624,True,False,False,False,True,315.0
+JOB-0603,2026-11-28,Kochi,South,Salesperson 016,Customer 008,Sea,Export,INCCU,DEHAM,539810.0,409700.0,INR,2026-09-12,,Delivered,130110.0,24.10292510327708,True,False,False,False,True,101.0
+JOB-0604,2026-02-09,Bhubaneswar,East,Salesperson 022,Customer 054,Air,Import,FRA,DEL,272540.0,239430.0,INR,2026-06-09,2026-03-11,Delivered,33110.0,12.148675423791003,False,True,False,False,False,
+JOB-0605,2026-10-20,Kolkata,East,Salesperson 021,Customer 022,Sea,Import,SGSIN,INMAA,460110.0,400740.0,INR,2026-07-11,,Delivered,59370.0,12.903436134837321,True,False,False,False,True,164.0
+JOB-0606,2026-12-09,Mumbai,West,Salesperson 030,Customer 038,Air,Import,PVG,DEL,52820.0,48860.0,INR,2026-09-26,,In transit,3960.0,7.4971601666035586,True,False,False,False,True,87.0
+JOB-0607,2026-11-26,Ludhiana,North,Salesperson 017,Customer 056,Air,Export,BOM,SIN,30900.0,23200.0,INR,2026-11-12,,In transit,7700.0,24.919093851132686,True,False,False,False,False,40.0
+JOB-0608,2026-09-30,Ludhiana,North,Salesperson 018,Customer 072,Air,Export,DEL,LHR,144910.0,130000.0,INR,2026-10-10,,Delivered,14910.0,10.289144986543372,False,False,False,False,True,73.0
+JOB-0609,2026-11-18,Ludhiana,North,Salesperson 017,Customer 057,Air,Import,PVG,BLR,71900.0,66260.0,INR,2026-07-12,,Delivered,5640.0,7.844228094575801,True,False,False,False,True,163.0
+JOB-0610,2026-09-10,Ahmedabad,West,Salesperson 007,Customer 059,Air,Export,DEL,HKG,3014.34,2573.73,USD,2026-10-18,2026-05-11,Delivered,440.6100000000001,14.617130118035792,False,True,False,False,False,
+JOB-0611,2026-10-09,Bengaluru,South,Salesperson 009,Customer 062,Sea,Export,INMUN,DEHAM,101240.0,80780.0,INR,2026-09-28,2026-08-11,Delivered,20460.0,20.209403397866456,True,True,False,False,False,
+JOB-0612,2026-11-29,Bhubaneswar,East,Salesperson 022,Customer 060,Air,Import,SIN,BLR,2688.92,2334.82,USD,2026-06-12,,Delivered,354.0999999999999,13.168855897535067,True,False,False,False,True,193.0
+JOB-0613,2026-09-23,Kolkata,East,Salesperson 005,Customer 040,Air,Export,DEL,PVG,94230.0,77060.0,INR,2026-01-10,,Delivered,17170.0,18.221373235699883,True,False,False,False,True,346.0
+JOB-0614,2026-04-09,Pune,West,Salesperson 001,Customer 023,Air,Import,LHR,BLR,133250.0,109700.0,INR,2026-09-19,,Delivered,23550.0,17.673545966228893,False,False,False,False,True,94.0
+JOB-0615,2026-04-10,Mumbai,West,Salesperson 004,Customer 076,Air,Import,HKG,CCU,101670.0,78190.0,INR,2026-10-21,,In transit,23480.0,23.094324776236842,False,False,False,False,True,62.0
+JOB-0616,2026-11-18,Chennai,South,Salesperson 014,Customer 050,Air,Export,MAA,JFK,11460.18,8780.53,AED,2026-06-12,,Delivered,2679.6499999999996,23.382267992300292,True,False,False,False,True,193.0
+JOB-0617,2026-10-18,Jaipur,North,Salesperson 006,Customer 079,Air,Export,AMD,NRT,278430.0,236400.0,INR,2026-03-11,2026-11-12,In transit,42030.0,15.095356103868118,True,False,False,False,False,
+JOB-0618,2026-07-09,Jaipur,North,Salesperson 013,Customer 027,Air,Import,PVG,BOM,203220.0,164110.0,INR,2026-09-18,,Delivered,39110.0,19.24515303611849,False,False,False,False,True,95.0
+JOB-0619,2026-10-09,Mumbai,West,Salesperson 011,Customer 028,Air,Export,MAA,PVG,170940.0,148120.0,INR,2026-09-21,2026-11-26,Delivered,22820.0,13.34971334971335,True,False,False,False,False,
+JOB-0620,2026-11-27,Chennai,South,Salesperson 014,Customer 069,Sea,Export,INVTZ,DEHAM,107330.0,99700.0,INR,2026-05-12,,Delivered,7630.0,7.108916425975961,True,False,False,False,True,224.0
+JOB-0621,2026-10-18,Mumbai,West,Salesperson 004,Customer 023,Sea,Export,INCOK,SGSIN,565110.0,430370.0,INR,2026-10-21,,Delivered,134740.0,23.84314558227602,False,False,False,False,True,62.0
+JOB-0622,2026-11-09,Bengaluru,South,Salesperson 010,Customer 056,Air,Export,CCU,NRT,17940.0,13780.0,INR,2026-09-26,2026-11-29,Delivered,4160.0,23.18840579710145,True,False,False,False,False,
+JOB-0623,2026-09-20,Bengaluru,South,Salesperson 010,Customer 004,Air,Export,BOM,PVG,3574.58,2880.0,USD,2026-09-10,2026-11-30,Delivered,694.5799999999999,19.431094002652056,True,False,False,False,False,
+JOB-0624,2026-10-28,Jaipur,North,Salesperson 006,Customer 064,Sea,Export,INVTZ,NLRTM,103850.0,93410.0,INR,2026-10-11,,Delivered,10440.0,10.052961001444391,True,False,False,False,True,72.0
+JOB-0625,2026-11-13,Bhubaneswar,East,Salesperson 008,Customer 044,Air,Export,DEL,JFK,250860.0,212020.0,INR,2026-03-12,,Delivered,38840.0,15.482739376544686,True,False,False,False,True,285.0
+JOB-0626,2026-11-09,Guwahati,East,Salesperson 003,Customer 021,Air,Export,BLR,JFK,174170.0,129340.0,INR,2026-09-20,2026-11-11,In transit,44830.0,25.73922030200379,True,False,False,False,False,
+JOB-0627,2026-04-11,Jaipur,North,Salesperson 013,Customer 035,Sea,Export,INCOK,USNYC,368980.0,349630.0,INR,2026-10-11,,Delivered,19350.0,5.24418667678465,False,False,False,False,True,72.0
+JOB-0628,2026-09-11,Kolkata,East,Salesperson 005,Customer 067,Sea,Export,INCCU,CNSHA,19053.54,14543.36,AED,2026-11-20,2026-09-12,Delivered,4510.18,23.67108684265496,False,True,False,False,False,
+JOB-0629,2026-09-24,Ahmedabad,West,Salesperson 007,Customer 014,Sea,Export,INMAA,CNSHA,265840.0,209510.0,INR,2026-07-10,2026-11-14,Delivered,56330.0,21.189437255492024,True,False,False,False,False,
+JOB-0630,2026-11-13,Ahmedabad,West,Salesperson 007,Customer 043,Air,Export,BLR,JFK,621.08,528.19,USD,2026-03-12,,Delivered,92.88999999999999,14.956205319765568,True,False,False,False,True,285.0
+JOB-0631,2026-10-10,Bengaluru,South,Salesperson 009,Customer 068,Sea,Import,NLRTM,INCCU,436770.0,383310.0,INR,2026-10-16,,In transit,53460.0,12.239851638161962,False,False,False,False,True,67.0
+JOB-0632,2026-10-17,Bengaluru,South,Salesperson 009,Customer 053,Sea,Import,VNSGN,INCOK,68040.0,58910.0,INR,2026-02-11,,Delivered,9130.0,13.418577307466196,True,False,False,False,True,314.0
+JOB-0633,2026-09-14,Bhubaneswar,East,Salesperson 008,Customer 022,Air,Export,MAA,HKG,18010.0,14310.0,INR,2026-03-10,,Delivered,3700.0,20.544142143253747,True,False,False,False,True,287.0
+JOB-0634,2026-11-30,Bengaluru,South,Salesperson 010,Customer 018,Sea,Import,DEHAM,INMAA,373940.0,334350.0,INR,,,Delivered,39590.0,10.587259988233406,False,False,False,True,False,
+JOB-0635,2026-10-28,Guwahati,East,Salesperson 024,Customer 002,Air,Import,NRT,DEL,205160.0,158240.0,INR,2026-02-11,,In transit,46920.0,22.869955156950674,True,False,False,False,True,314.0
+JOB-0636,2026-11-30,Ludhiana,North,Salesperson 018,Customer 037,Sea,Export,INCOK,AEJEA,427200.0,387400.0,INR,2026-10-12,,In transit,39800.0,9.316479400749063,True,False,False,False,True,71.0
+JOB-0637,2026-09-22,Chennai,South,Salesperson 014,Customer 052,Sea,Import,SGSIN,INMUN,150530.0,138890.0,INR,2026-08-10,,Delivered,11640.0,7.732677871520627,True,False,False,False,True,134.0
+JOB-0638,2026-09-14,Bhubaneswar,East,Salesperson 008,Customer 063,Air,Import,HKG,DEL,81300.0,68270.0,INR,2026-09-17,2026-02-11,Delivered,13030.0,16.027060270602707,False,True,False,False,False,
+JOB-0639,2026-11-27,Ludhiana,North,Salesperson 018,Customer 006,Sea,Import,AEJEA,INNSA,210360.0,186800.0,INR,2026-06-12,,Delivered,23560.0,11.199847879825061,True,False,False,False,True,193.0
+JOB-0640,2026-07-11,Ahmedabad,West,Salesperson 012,Customer 045,Sea,Export,INCCU,GBFXT,596430.0,518070.0,INR,,,Delivered,78360.0,13.138172124138626,False,False,False,True,False,
+JOB-0641,2026-12-10,Ludhiana,North,Salesperson 018,Customer 034,Sea,Export,INCOK,SGSIN,503460.0,393950.0,INR,2026-10-20,2026-01-12,Delivered,109510.0,21.751479760060384,True,True,False,False,False,
+JOB-0642,2026-12-11,Jaipur,North,Salesperson 006,Customer 049,Sea,Export,INVTZ,SGSIN,186960.0,206660.0,INR,2026-11-30,,Delivered,-19700.0,-10.537013264869492,True,False,True,False,False,22.0
+JOB-0643,2026-09-15,Bhubaneswar,East,Salesperson 022,Customer 032,Air,Export,BOM,SIN,38550.0,32490.0,INR,2026-04-10,,Delivered,6060.0,15.719844357976653,True,False,False,False,True,256.0
+JOB-0644,2026-11-28,Mumbai,West,Salesperson 004,Customer 032,Sea,Export,INCOK,DEHAM,373850.0,290190.0,INR,2026-03-12,,In transit,83660.0,22.37795907449512,True,False,False,False,True,285.0
+JOB-0645,2026-09-28,Kolkata,East,Salesperson 021,Customer 023,Sea,Import,NLRTM,INMAA,252150.0,217450.0,INR,2026-05-10,2026-10-30,Delivered,34700.0,13.761649811620066,True,False,False,False,False,
+JOB-0646,2026-02-09,Guwahati,East,Salesperson 003,Customer 003,Sea,Import,CNSHA,INCOK,180340.0,1603100.0,INR,2026-09-19,2026-12-10,Delivered,-1422760.0,-788.9320173006543,False,False,True,False,False,
+JOB-0647,2026-10-06,Mumbai,West,Salesperson 004,Customer 040,Sea,Export,INVTZ,USNYC,246280.0,206260.0,INR,2026-12-10,2026-11-26,Delivered,40020.0,16.249796979048238,False,True,False,False,False,
+JOB-0648,2026-09-18,Pune,West,Salesperson 019,Customer 029,Sea,Export,INVTZ,AEJEA,309320.0,241770.0,INR,2026-09-27,,Delivered,67550.0,21.838225785594208,False,False,False,False,True,86.0
+JOB-0649,2026-11-28,Bhubaneswar,East,Salesperson 022,Customer 051,Sea,Export,INCCU,DEHAM,392390.0,339560.0,INR,2026-08-12,,Delivered,52830.0,13.463645862534722,True,False,False,False,True,132.0
+JOB-0650,2026-04-10,Delhi,North,Salesperson 023,Customer 051,Sea,Import,DEHAM,INMUN,430630.0,342590.0,INR,2026-10-18,,Delivered,88040.0,20.444465086036736,False,False,False,False,True,65.0
+JOB-0651,2026-09-19,Chennai,South,Salesperson 002,Customer 065,Sea,Export,INVTZ,DEHAM,1441.45,1343.61,USD,2026-04-10,2026-11-16,Delivered,97.84000000000015,6.787609698567425,True,False,False,False,False,
+JOB-0652,2026-04-09,Delhi,North,Salesperson 015,Customer 002,Air,Import,DXB,DEL,28170.0,26670.0,INR,2026-09-09,2026-06-12,Delivered,1500.0,5.324813631522897,False,True,False,False,False,
+JOB-0653,2026-10-14,Kolkata,East,Salesperson 021,Customer 045,Air,Import,LHR,DEL,12294.25,10334.51,AED,2026-10-18,,Delivered,1959.7399999999998,15.94029729345019,False,False,False,False,True,65.0
+JOB-0654,2026-12-10,Guwahati,East,Salesperson 003,Customer 022,Sea,Import,NLRTM,INCCU,450150.0,359140.0,INR,2026-01-11,,In transit,91010.0,20.217705209374653,True,False,False,False,True,345.0
+JOB-0655,2026-09-25,Delhi,North,Salesperson 015,Customer 055,Sea,Import,GBFXT,INVTZ,333480.0,281620.0,INR,2026-07-10,2026-02-12,Delivered,51860.0,15.55115749070409,True,True,False,False,False,
+JOB-0656,2026-09-17,Delhi,North,Salesperson 015,Customer 020,Air,Import,FRA,BOM,263890.0,212290.0,INR,2026-09-22,,Delivered,51600.0,19.553601879571033,False,False,False,False,True,91.0
+JOB-0657,2026-07-10,Bhubaneswar,East,Salesperson 008,Customer 064,Air,Export,AMD,PVG,186120.0,151470.0,INR,2026-10-16,,Delivered,34650.0,18.617021276595743,False,False,False,False,True,67.0
+JOB-0658,2026-10-13,Guwahati,East,Salesperson 003,Customer 069,Sea,Import,VNSGN,INCCU,93040.0,81060.0,INR,2026-10-18,,Delivered,11980.0,12.876182287188307,False,False,False,False,True,65.0
+JOB-0659,2026-10-27,Jaipur,North,Salesperson 013,Customer 019,Air,Export,CCU,DXB,27790.0,25340.0,INR,2026-10-11,2026-05-12,Delivered,2450.0,8.816120906801007,True,True,False,False,False,
+JOB-0660,2026-08-09,Ahmedabad,West,Salesperson 012,Customer 031,Sea,Export,INMUN,USNYC,401060.0,343750.0,INR,2026-09-18,2026-08-10,Delivered,57310.0,14.289632473944048,False,True,False,False,False,
+JOB-0661,2026-09-23,Pune,West,Salesperson 001,Customer 046,Sea,Import,GBFXT,INCOK,434620.0,402970.0,INR,2026-10-10,2026-03-12,Delivered,31650.0,7.2822235516083005,False,True,False,False,False,
+JOB-0662,2026-10-20,Pune,West,Salesperson 019,Customer 058,Sea,Export,INVTZ,AEJEA,217340.0,165690.0,INR,2026-01-11,,Delivered,51650.0,23.764608447593634,True,False,False,False,True,345.0
+JOB-0663,2026-10-10,Guwahati,East,Salesperson 003,Customer 008,Air,Import,PVG,DEL,11013.72,8375.22,AED,2026-10-15,,Delivered,2638.5,23.95648336801735,False,False,False,False,True,68.0
+JOB-0664,2026-05-10,Jaipur,North,Salesperson 006,Customer 045,Sea,Import,NLRTM,INVTZ,153240.0,117490.0,INR,2026-09-10,2026-07-11,Delivered,35750.0,23.329417906551814,False,True,False,False,False,
+JOB-0665,2026-12-10,Mumbai,West,Salesperson 004,Customer 011,Sea,Import,DEHAM,INNSA,458590.0,356270.0,INR,2026-01-11,,Delivered,102320.0,22.31186898972939,True,False,False,False,True,345.0
+JOB-0666,2026-09-13,Chennai,South,Salesperson 014,Customer 010,Air,Import,DXB,MAA,103690.0,80590.0,INR,2026-09-24,2026-01-11,Delivered,23100.0,22.277943871154402,False,True,False,False,False,
+JOB-0667,2026-11-26,Guwahati,East,Salesperson 024,Customer 001,Sea,Export,INNSA,AEJEA,348540.0,280470.0,INR,2026-06-12,,Delivered,68070.0,19.53003959373386,True,False,False,False,True,193.0
+JOB-0668,2026-09-21,Bhubaneswar,East,Salesperson 008,Customer 017,Sea,Import,VNSGN,INMUN,40680.0,31620.0,INR,2026-03-10,2026-11-16,Delivered,9060.0,22.271386430678465,True,False,False,False,False,
+JOB-0669,2026-10-18,Pune,West,Salesperson 001,Customer 071,Air,Import,SIN,BLR,246350.0,211080.0,INR,2026-07-11,2026-07-12,Delivered,35270.0,14.317028617820174,True,False,False,False,False,
+JOB-0670,2026-10-23,Mumbai,West,Salesperson 028,Customer 010,Air,Export,BOM,LHR,267880.0,204860.0,INR,2026-08-11,,Delivered,63020.0,23.525459160818276,True,False,False,False,True,133.0
+JOB-0671,2026-11-21,Kochi,South,Salesperson 016,Customer 047,Air,Export,BOM,PVG,4661.95,3755.31,AED,2026-03-12,,In transit,906.6399999999999,19.447656023766875,True,False,False,False,True,285.0
+JOB-0672,2026-09-14,Mumbai,West,Salesperson 011,Customer 066,Sea,Export,INCCU,SGSIN,421340.0,398140.0,INR,2026-09-21,2026-02-11,Delivered,23200.0,5.506241989841933,False,True,False,False,False,
+JOB-0673,2026-09-23,Kolkata,East,Salesperson 021,Customer 027,Air,Import,NRT,BOM,285480.0,221280.0,INR,2026-02-10,2026-10-12,Delivered,64200.0,22.488440521227407,True,False,False,False,False,
+JOB-0674,2026-09-28,Chennai,South,Salesperson 014,Customer 050,Air,Export,CCU,JFK,191000.0,158990.0,INR,2026-03-10,2026-11-28,Delivered,32010.0,16.759162303664922,True,False,False,False,False,
+JOB-0675,2026-01-09,Pune,North,Salesperson 019,Customer 028,Sea,Import,VNSGN,INNSA,225770.0,196190.0,INR,2026-09-14,2026-09-11,In transit,29580.0,13.101829295300526,False,True,False,False,False,
+JOB-0676,2026-10-20,Ahmedabad,West,Salesperson 012,Customer 040,Sea,Import,NLRTM,INCCU,260750.0,222180.0,INR,2026-08-11,2026-11-12,In transit,38570.0,14.791946308724832,True,False,False,False,False,
+JOB-0677,2026-09-28,Delhi,North,Salesperson 015,Customer 072,Air,Export,DEL,HKG,102210.0,94710.0,INR,2026-12-10,2026-06-11,Delivered,7500.0,7.33783387144115,False,True,False,False,False,
+JOB-0678,2026-11-01,Jaipur,North,Salesperson 013,Customer 023,Air,Export,CCU,SIN,155450.0,142160.0,INR,2026-08-11,2026-09-12,Delivered,13290.0,8.549372788678031,True,False,False,False,False,
+JOB-0679,2026-11-19,Bhubaneswar,East,Salesperson 008,Customer 033,Air,Export,BLR,DXB,74050.0,65540.0,INR,2026-07-12,,Delivered,8510.0,11.49223497636732,True,False,False,False,True,163.0
+JOB-0680,2026-09-22,Ludhiana,North,Salesperson 017,Customer 070,Sea,Import,DEHAM,INCCU,477210.0,409820.0,INR,2026-10-10,2026-08-11,In transit,67390.0,14.121665514134238,False,True,False,False,False,
+JOB-0681,2026-06-10,Ludhiana,North,Salesperson 017,Customer 019,Air,Import,SIN,DEL,130440.0,104700.0,INR,2026-10-22,2026-09-12,In transit,25740.0,19.733210671573136,False,True,False,False,False,
+JOB-0682,2026-01-11,Ludhiana,North,Salesperson 018,Customer 032,Air,Import,DXB,BOM,280100.0,232120.0,INR,2026-09-11,,Delivered,47980.0,17.129596572652623,False,False,False,False,True,102.0
+JOB-0683,2026-11-20,Ludhiana,North,Salesperson 017,Customer 061,Sea,Export,INMUN,CNSHA,4319.88,3393.98,USD,2026-09-12,,Delivered,925.9000000000001,21.43346574441883,True,False,False,False,True,101.0
+JOB-0684,2026-10-28,Jaipur,North,Salesperson 006,Customer 038,Air,Import,HKG,CCU,126290.0,98650.0,INR,2026-05-11,,In transit,27640.0,21.886135085913374,True,False,False,False,True,225.0
+JOB-0685,2026-11-22,Guwahati,East,Salesperson 003,Customer 010,Air,Import,NRT,BLR,215280.0,172800.0,INR,2026-05-12,,Delivered,42480.0,19.732441471571907,True,False,False,False,True,224.0
+JOB-0686,2026-01-10,Jaipur,North,Salesperson 006,Customer 043,Sea,Import,GBFXT,INMAA,72430.0,54910.0,INR,2026-10-18,2026-09-11,Delivered,17520.0,24.188872014358694,False,True,False,False,False,
+JOB-0687,2026-04-09,Ludhiana,North,Salesperson 017,Customer 036,Air,Export,BOM,SIN,123550.0,92800.0,INR,2026-09-15,,Delivered,30750.0,24.888709024686364,False,False,False,False,True,98.0
+JOB-0688,2026-12-11,Guwahati,East,Salesperson 024,Customer 069,Sea,Export,INMUN,AEJEA,332270.0,274710.0,INR,2026-11-21,,Delivered,57560.0,17.32326120323833,True,False,False,False,False,31.0
+JOB-0689,2026-10-23,Pune,West,Salesperson 001,Customer 057,Air,Import,LHR,BOM,143520.0,113820.0,INR,2026-09-11,,Delivered,29700.0,20.693979933110366,True,False,False,False,True,102.0
+JOB-0690,2026-10-20,Kolkata,East,Salesperson 021,Customer 043,Air,Export,AMD,LHR,397.95,355.54,USD,2026-10-24,2026-10-12,In transit,42.40999999999997,10.657117728357827,False,True,False,False,False,
+JOB-0691,2026-08-09,Guwahati,East,Salesperson 024,Customer 078,Air,Export,BOM,DXB,4024.34,3309.73,AED,2026-09-16,2026-02-11,Delivered,714.6100000000001,17.757197453495483,False,True,False,False,False,
+JOB-0692,2026-10-09,Chennai,South,Salesperson 014,Customer 055,Air,Export,BLR,HKG,165440.0,132260.0,INR,2026-09-19,2026-12-13,Delivered,33180.0,20.05560928433269,True,False,False,False,False,
+JOB-0693,2026-10-17,Jaipur,North,Salesperson 013,Customer 046,Sea,Import,CNSHA,INVTZ,167350.0,152550.0,INR,2026-10-21,,In transit,14800.0,8.843740663280549,False,False,False,False,True,62.0
+JOB-0694,2026-09-17,Jaipur,North,Salesperson 013,Customer 025,Sea,Import,AEJEA,INNSA,512960.0,419140.0,INR,2026-09-20,,In transit,93820.0,18.28992514036182,False,False,False,False,True,93.0
+JOB-0695,2026-09-22,Bengaluru,South,Salesperson 009,Customer 021,Air,Export,AMD,NRT,270480.0,254400.0,INR,2026-12-10,2026-11-23,Delivered,16080.0,5.944986690328305,False,True,False,False,False,
+JOB-0696,2026-09-21,Kolkata,East,Salesperson 005,Customer 008,Sea,Import,SGSIN,INNSA,520950.0,414550.0,INR,2026-09-26,2026-01-11,Delivered,106400.0,20.424224973605913,False,True,False,False,False,
+JOB-0697,2026-12-10,Bhubaneswar,East,Salesperson 022,Customer 066,Sea,Import,USNYC,INCOK,190520.0,164260.0,INR,2026-10-27,2026-10-12,In transit,26260.0,13.783329834138147,True,True,False,False,False,
+JOB-0698,2026-10-27,Ludhiana,North,Salesperson 017,Customer 030,Air,Import,PVG,AMD,242710.0,228670.0,INR,2026-02-11,,In transit,14040.0,5.78468130690948,True,False,False,False,True,314.0
+JOB-0699,2026-10-26,Mumbai,West,Salesperson 011,Customer 018,Air,Import,DXB,MAA,3533.37,3109.4,USD,2026-11-13,2026-09-12,Delivered,423.9699999999998,11.999026425197469,False,True,False,False,False,
+JOB-0700,2026-09-13,Bhubaneswar,East,Salesperson 008,Customer 002,Sea,Import,AEJEA,INCOK,160100.0,131940.0,INR,2026-03-10,2026-10-24,Delivered,28160.0,17.58900687070581,True,False,False,False,False,
+JOB-0701,2026-09-20,Chennai,South,Salesperson 002,Customer 070,Air,Export,BLR,PVG,55380.0,43840.0,INR,2026-06-10,2026-11-29,Delivered,11540.0,20.837847598410978,True,False,False,False,False,
+JOB-0702,2026-09-21,Mumbai,West,Salesperson 011,Customer 008,Air,Import,JFK,BOM,48650.0,43020.0,INR,2026-08-10,2026-09-11,In transit,5630.0,11.572456320657759,True,False,False,False,False,
+JOB-0703,2026-11-25,Chennai,South,Salesperson 002,Customer 061,Sea,Import,SGSIN,INCCU,10845.13,8269.91,AED,2026-01-12,,Delivered,2575.2199999999993,23.745404619400592,True,False,False,False,True,344.0
+JOB-0704,2026-11-22,Delhi,North,Salesperson 015,Customer 048,Air,Export,DEL,NRT,88320.0,68810.0,INR,2026-04-12,,In transit,19510.0,22.090126811594203,True,False,False,False,True,254.0
+JOB-0705,2026-02-11,Bhubaneswar,East,Salesperson 008,Customer 040,Sea,Import,AEJEA,INCCU,201750.0,157220.0,INR,2026-06-11,,In transit,44530.0,22.071871127633212,False,False,False,False,True,194.0
+JOB-0706,2026-12-10,Pune,West,Salesperson 001,Customer 067,Air,Export,AMD,NRT,231570.0,219080.0,INR,2026-10-22,2026-11-28,In transit,12490.0,5.39361748067539,True,False,False,False,False,
+JOB-0707,2026-10-23,Chennai,South,Salesperson 002,Customer 014,Sea,Import,USNYC,INVTZ,189480.0,151640.0,INR,2026-02-11,2026-01-12,Delivered,37840.0,19.970445429596793,True,True,False,False,False,
+JOB-0708,2026-09-24,Jaipur,North,Salesperson 013,Customer 039,Air,Export,BLR,DXB,258450.0,198040.0,INR,2026-05-10,,Delivered,60410.0,23.373960147030374,True,False,False,False,True,226.0
+JOB-0709,2026-10-25,Bengaluru,South,Salesperson 009,Customer 079,Sea,Import,USNYC,INNSA,228910.0,255840.0,INR,2026-09-11,,In transit,-26930.0,-11.764448910051986,True,False,True,False,True,102.0
+JOB-0710,2026-12-11,Kolkata,East,Salesperson 005,Customer 030,Sea,Import,DEHAM,INMUN,6253.86,5784.94,USD,2026-11-23,2026-10-12,In transit,468.9200000000001,7.498089180122358,True,True,False,False,False,
+JOB-0711,2026-11-09,Pune,North,Salesperson 001,Customer 057,Sea,Export,INCOK,USNYC,486820.0,460950.0,INR,2026-09-28,2026-10-16,Delivered,25870.0,5.3140791257548985,True,False,False,False,False,
+JOB-0712,2026-11-26,Pune,West,Salesperson 019,Customer 042,Sea,Import,GBFXT,INCCU,542050.0,438880.0,INR,2026-03-12,,In transit,103170.0,19.033299511115214,True,False,False,False,True,285.0
+JOB-0713,2026-09-13,Delhi,North,Salesperson 015,Customer 051,Sea,Import,VNSGN,INMAA,333370.0,248120.0,INR,2026-03-10,2026-04-12,Delivered,85250.0,25.572187059423463,True,False,False,False,False,
+JOB-0714,2026-05-10,Mumbai,West,Salesperson 011,Customer 046,Sea,Export,INCOK,USNYC,129150.0,114590.0,INR,2026-09-10,,Delivered,14560.0,11.27371273712737,False,False,False,False,True,103.0
+JOB-0715,2026-11-21,Kolkata,East,Salesperson 005,Customer 044,Sea,Export,INCCU,VNSGN,152780.0,140730.0,INR,2026-05-12,,Delivered,12050.0,7.887158004974474,True,False,False,False,True,224.0
+JOB-0716,2026-10-20,Jaipur,North,Salesperson 013,Customer 072,Air,Import,SIN,AMD,269630.0,218380.0,INR,,,Delivered,51250.0,19.00752883581204,False,False,False,True,False,
+JOB-0717,2026-03-09,Kolkata,East,Salesperson 005,Customer 014,Air,Import,JFK,MAA,38820.0,35650.0,INR,2026-08-09,,Delivered,3170.0,8.16589386913962,False,False,False,False,True,135.0
+JOB-0718,2026-02-09,Pune,West,Salesperson 001,Customer 061,Sea,Import,VNSGN,INVTZ,170370.0,131460.0,INR,2026-09-15,2026-02-12,Delivered,38910.0,22.838527909843283,False,True,False,False,False,
+JOB-0719,2026-09-30,Kolkata,East,Salesperson 005,Customer 050,Sea,Export,INMAA,CNSHA,467380.0,434280.0,INR,2026-10-16,2026-04-12,Delivered,33100.0,7.0820317514656175,False,True,False,False,False,
+JOB-0720,2026-03-10,Ludhiana,North,Salesperson 018,Customer 062,Sea,Import,VNSGN,INVTZ,366420.0,283890.0,INR,2026-10-19,,In transit,82530.0,22.523333879155068,False,False,False,False,True,64.0
+JOB-0721,2026-07-10,Chennai,South,Salesperson 014,Customer 020,Sea,Export,INCCU,VNSGN,308770.0,274590.0,INR,2026-01-10,,Delivered,34180.0,11.069728276710821,True,False,False,False,True,346.0
+JOB-0722,2026-11-10,Mumbai,West,Salesperson 011,Customer 013,Sea,Export,INCCU,VNSGN,42890.0,33490.0,INR,2026-10-14,,Delivered,9400.0,21.916530659827465,True,False,False,False,True,69.0
+JOB-0723,2026-09-15,Jaipur,North,Salesperson 006,Customer 024,Air,Export,DEL,FRA,104280.0,98600.0,INR,2026-09-26,2026-05-12,Delivered,5680.0,5.446873801304181,False,True,False,False,False,
+JOB-0724,2026-03-09,Chennai,South,Salesperson 014,Customer 036,Sea,Export,INVTZ,DEHAM,587650.0,516090.0,INR,2026-07-09,,Delivered,71560.0,12.177316429847698,False,False,False,False,True,166.0
+JOB-0725,2026-06-11,Mumbai,West,Salesperson 004,Customer 011,Air,Export,AMD,FRA,44530.0,40100.0,INR,2026-12-11,2026-11-29,Delivered,4430.0,9.948349427352348,False,True,False,False,False,
+JOB-0726,2026-11-20,Ludhiana,North,Salesperson 018,Customer 070,Sea,Import,USNYC,INCCU,142620.0,108370.0,INR,2026-10-12,,In transit,34250.0,24.0148646753611,True,False,False,False,True,71.0
+JOB-0727,2026-11-24,Pune,West,Salesperson 001,Customer 062,Air,Export,CCU,LHR,256680.0,228740.0,INR,2026-06-12,,Delivered,27940.0,10.885148823437744,True,False,False,False,True,193.0
+JOB-0728,2026-09-25,Bengaluru,South,Salesperson 009,Customer 051,Sea,Export,INCOK,SGSIN,162220.0,122580.0,INR,2026-07-10,,Delivered,39640.0,24.43595117741339,True,False,False,False,True,165.0
+JOB-0729,2026-08-10,Guwahati,East,Salesperson 003,Customer 006,Air,Export,BLR,PVG,48510.0,46040.0,INR,2026-10-19,,In transit,2470.0,5.091733663162234,False,False,False,False,True,64.0
+JOB-0730,2026-09-14,Mumbai,West,Salesperson 004,Customer 064,Air,Export,DEL,HKG,87470.0,68330.0,INR,2026-09-29,2026-07-11,Delivered,19140.0,21.881788041614268,False,True,False,False,False,
+JOB-0731,2026-11-20,Kolkata,East,Salesperson 021,Customer 071,Sea,Import,SGSIN,INMAA,240980.0,223920.0,INR,2026-08-12,,Delivered,17060.0,7.079425678479542,True,False,False,False,True,132.0
+JOB-0732,2026-06-10,Kolkata,East,Salesperson 021,Customer 076,Sea,Import,VNSGN,INMUN,227710.0,188510.0,INR,2026-10-10,2026-01-12,Delivered,39200.0,17.214878573624347,False,True,False,False,False,
+JOB-0733,2026-08-10,Chennai,South,Salesperson 014,Customer 018,Sea,Export,INMAA,AEJEA,6130.6,5180.12,USD,2026-10-20,2026-08-11,Delivered,950.4800000000005,15.503865853260699,False,True,False,False,False,
+JOB-0734,2026-12-10,Delhi,North,Salesperson 023,Customer 038,Sea,Export,INVTZ,DEHAM,368690.0,316780.0,INR,2026-10-19,2026-12-15,Delivered,51910.0,14.079579050150533,True,False,False,False,False,
+JOB-0735,2026-10-20,Delhi,North,Salesperson 023,Customer 027,Sea,Export,INMUN,SGSIN,198820.0,155990.0,INR,2026-09-11,2026-03-12,Delivered,42830.0,21.542098380444624,True,True,False,False,False,
+JOB-0736,2026-11-18,Delhi,North,Salesperson 015,Customer 072,Sea,Import,USNYC,INMAA,490540.0,397620.0,INR,2026-03-12,,Delivered,92920.0,18.942390019162556,True,False,False,False,True,285.0
+JOB-0737,2026-12-10,Guwahati,East,Salesperson 024,Customer 038,Sea,Export,INMUN,DEHAM,3350.48,3002.53,USD,2026-10-29,,Delivered,347.9499999999998,10.385079152837797,True,False,False,False,False,54.0
+JOB-0738,2026-09-26,Kochi,South,Salesperson 020,Customer 068,Air,Export,AMD,NRT,167060.0,129020.0,INR,2026-12-10,2026-11-28,Delivered,38040.0,22.770262181252246,False,True,False,False,False,
+JOB-0739,2026-10-29,Pune,West,Salesperson 019,Customer 054,Sea,Import,NLRTM,INMAA,440500.0,398740.0,INR,2026-10-11,,Delivered,41760.0,9.480136208853574,True,False,False,False,True,72.0
+JOB-0740,2026-10-09,Bengaluru,South,Salesperson 009,Customer 022,Sea,Import,DEHAM,INMAA,401010.0,379050.0,INR,2026-09-29,,Delivered,21960.0,5.476172664023341,True,False,False,False,True,84.0
+JOB-0741,2026-02-09,Chennai,South,Salesperson 014,Customer 008,Sea,Export,INCCU,CNSHA,550450.0,431460.0,INR,2026-05-09,2026-01-11,Delivered,118990.0,21.61685893359978,False,True,False,False,False,
+JOB-0742,2026-09-19,Kochi,South,Salesperson 016,Customer 062,Air,Export,BOM,FRA,167550.0,136870.0,INR,2026-09-29,,Delivered,30680.0,18.310951954640405,False,False,False,False,True,84.0
+JOB-0743,2026-09-20,Delhi,North,Salesperson 015,Customer 045,Sea,Import,VNSGN,INNSA,571690.0,516640.0,INR,2026-09-26,,Delivered,55050.0,9.629344574857003,False,False,False,False,True,87.0
+JOB-0744,2026-10-17,Chennai,South,Salesperson 002,Customer 037,Sea,Import,AEJEA,INMAA,306120.0,250170.0,INR,2026-10-21,,Delivered,55950.0,18.277146217169737,False,False,False,False,True,62.0
+JOB-0745,2026-09-27,Mumbai,West,Salesperson 004,Customer 055,Sea,Import,SGSIN,INVTZ,550150.0,425250.0,INR,2026-10-14,,Delivered,124900.0,22.702899209306555,False,False,False,False,True,69.0
+JOB-0746,2026-10-31,Ahmedabad,West,Salesperson 007,Customer 057,Sea,Export,INVTZ,DEHAM,541750.0,511200.0,INR,2026-07-11,,In transit,30550.0,5.639132441162898,True,False,False,False,True,164.0
+JOB-0747,2026-10-15,Kolkata,East,Salesperson 021,Customer 004,Sea,Export,INCCU,NLRTM,131570.0,122080.0,INR,2026-10-20,,In transit,9490.0,7.212890476552405,False,False,False,False,True,63.0
+JOB-0748,2026-12-10,Chennai,South,Salesperson 014,Customer 049,Sea,Export,INMUN,NLRTM,44510.0,34440.0,INR,2026-10-15,2026-11-26,Delivered,10070.0,22.624129409121547,True,False,False,False,False,
+JOB-0749,2026-09-25,Bhubaneswar,East,Salesperson 008,Customer 012,Sea,Export,INCOK,GBFXT,7966.81,6226.55,AED,2026-06-10,,In transit,1740.2600000000002,21.843874775474752,True,False,False,False,True,195.0
+JOB-0750,2026-10-25,Bhubaneswar,East,Salesperson 008,Customer 015,Sea,Import,DEHAM,INMAA,4425.3,3558.92,USD,2026-09-11,,Delivered,866.3800000000001,19.577881725532734,True,False,False,False,True,102.0
+JOB-0751,2026-12-10,Chennai,South,Salesperson 002,Customer 006,Sea,Import,GBFXT,INVTZ,316810.0,278360.0,INR,2026-10-19,,Delivered,38450.0,12.136611849373441,True,False,False,False,True,64.0
+JOB-0752,2026-12-11,Guwahati,East,Salesperson 003,Customer 025,Air,Import,SIN,CCU,230830.0,212400.0,INR,2026-11-23,,Delivered,18430.0,7.984230819217605,True,False,False,False,False,29.0
+JOB-0753,2026-09-19,Kolkata,East,Salesperson 021,Customer 075,Air,Import,FRA,AMD,42350.0,36250.0,INR,2026-09-09,2026-10-17,Delivered,6100.0,14.403778040141676,True,False,False,False,False,
+JOB-0754,2026-07-10,Bhubaneswar,East,Salesperson 022,Customer 061,Sea,Import,GBFXT,INVTZ,536670.0,409000.0,INR,2026-10-15,2026-07-12,Delivered,127670.0,23.789293234203516,False,True,False,False,False,
+JOB-0755,2026-09-20,Jaipur,North,Salesperson 013,Customer 041,Air,Import,NRT,DEL,252790.0,234590.0,INR,2026-09-23,,Delivered,18200.0,7.199651884963804,False,False,False,False,True,90.0
+JOB-0756,2026-01-11,Bengaluru,South,Salesperson 010,Customer 072,Sea,Import,DEHAM,INNSA,1251.69,943.37,USD,2026-05-11,,Delivered,308.32000000000005,24.632297134274463,False,False,False,False,True,225.0
+JOB-0757,2026-09-30,Ahmedabad,West,Salesperson 007,Customer 079,Sea,Export,INCCU,SGSIN,507330.0,474910.0,INR,2026-10-20,,In transit,32420.0,6.390317939014054,False,False,False,False,True,63.0
+JOB-0758,2026-09-17,Mumbai,West,Salesperson 004,Customer 055,Air,Import,DXB,AMD,38610.0,35330.0,INR,2026-04-10,2026-10-26,Delivered,3280.0,8.495208495208495,True,False,False,False,False,
+JOB-0759,2026-09-21,Kochi,South,Salesperson 020,Customer 005,Sea,Import,AEJEA,INMAA,6343.86,4932.77,USD,2026-07-10,,In transit,1411.0899999999992,22.243397552909418,True,False,False,False,True,165.0
+JOB-0760,2026-11-27,Bhubaneswar,East,Salesperson 008,Customer 073,Sea,Export,INNSA,DEHAM,589550.0,451370.0,INR,2026-03-12,,Delivered,138180.0,23.43821558816046,True,False,False,False,True,285.0
